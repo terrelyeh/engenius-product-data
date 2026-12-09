@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" fill="none" stroke="var(--ill-line, #4a5568)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="20" y="13" width="50" height="78" rx="2" fill="var(--ill-top, #efe9dc)"/>
+    <rect x="24" y="9" width="50" height="78" rx="2" fill="var(--ill-top, #efe9dc)"/>
+    <rect x="33" y="9" width="32" height="78" fill="var(--ill-fill, #ffffff)"/>
+    <path d="M28.5 18v8M28.5 70v8M69.5 18v8M69.5 70v8" stroke="var(--ill-detail, #8a94a3)"/>
+    <path d="M26.5 36v24M71.5 36v24" stroke="var(--ill-detail, #8a94a3)"/>
+    <rect x="37.5" y="13" width="23" height="27" rx="2.5" stroke="var(--ill-detail, #8a94a3)"/>
+    <path d="M43 18h3M52 18h3M43 22.5h3M52 22.5h3M47.5 27h3" stroke="var(--ill-led, #0277BD)"/>
+    <rect x="45" y="31" width="8" height="4.4" rx="1" stroke="var(--ill-detail, #8a94a3)"/>
+    <path d="M43 56h12" stroke="var(--ill-detail, #8a94a3)"/>
+    <rect x="38" y="66" width="22" height="18" rx="1" stroke="var(--ill-detail, #8a94a3)"/>
+    <path d="M42 70.5h14v6.5h-3v3h-8v-3h-3z" stroke="var(--ill-detail, #8a94a3)"/>
+</svg>
