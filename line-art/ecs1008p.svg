@@ -3,12 +3,12 @@
 <rect x="8" y="39" width="84" height="16" rx="1.5" fill="var(--ill-fill, #ffffff)"/>
 <path d="M11.9 43h4.9" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
 <circle cx="13.9" cy="45.5" r="1.1" fill="var(--ill-led, #0277BD)" stroke="none"/><circle cx="13.9" cy="49" r="1.1" fill="var(--ill-detail, #8a94a3)" stroke="none"/><circle cx="13.9" cy="52.5" r="1.1" fill="var(--ill-detail, #8a94a3)" stroke="none"/>
-<rect x="18.7" y="43.8" width="5.3" height="6.5" rx=".8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<rect x="24.8" y="43.8" width="5.3" height="6.5" rx=".8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<rect x="30.9" y="43.8" width="5.3" height="6.5" rx=".8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<rect x="36.9" y="43.8" width="5.3" height="6.5" rx=".8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<rect x="45.5" y="43.8" width="5.3" height="6.5" rx=".8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<rect x="51.6" y="43.8" width="5.3" height="6.5" rx=".8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<rect x="57.6" y="43.8" width="5.3" height="6.5" rx=".8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<rect x="63.7" y="43.8" width="5.3" height="6.5" rx=".8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="18.7" y="43.8" width="5.3" height="6.5" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="26.4" y="43.8" width="5.3" height="6.5" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="34.1" y="43.8" width="5.3" height="6.5" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="41.8" y="43.8" width="5.3" height="6.5" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="51.5" y="43.8" width="5.3" height="6.5" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="59.2" y="43.8" width="5.3" height="6.5" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="66.9" y="43.8" width="5.3" height="6.5" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="74.6" y="43.8" width="5.3" height="6.5" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
 </svg>
