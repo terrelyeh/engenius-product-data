@@ -9,12 +9,13 @@
 - **用在哪**：型號沒有產品照時的備用圖、規劃工具與文件。產品照有的話優先用產品照。
 - **不要直接縮小**：縮到 32 px 以下就糊成一團，小尺寸改用下面的類型小圖。
 - **怎麼畫**：用 repo 裡的 skill `.claude/skills/line-art/`（畫法細節在 `references/style.md`），照產品 icon 手寫 SVG，不自動描線。標誌畫雲的輪廓；鏡頭最多兩圈加中心點。
-- **目前有**：攝影機 ECC100、ECC120、ECC500；AP 全部 19 款（ECW120、130、160、201L-AC、201L-POE、210L、212L、215、220、220S、230、230S、260、270、336、516L、526、536、560）；交換器全部 22 款；Gateway 全部 4 款（ESG320、510、610、620）。
+- **目前有**：攝影機 ECC100、ECC120、ECC500；AP 全部 19 款（ECW120、130、160、201L-AC、201L-POE、210L、212L、215、220、220S、230、230S、260、270、336、516L、526、536、560）；交換器全部 22 款；Gateway 全部 4 款（ESG320、510、610、620）；NVS EVS1002D、EVS1004D（沒有產品 icon，照去背照片畫）。
 - **總覽圖**：每條產品線一張，放在 `overview/`，由 `tools/build_overview.py` 產生（新增或修改線稿後跑一次，`tools/check.py` 會檢查有沒有過期）。
 
   ![AP](overview/ap.svg)
   ![交換器](overview/switch.svg)
   ![Gateway](overview/gateway.svg)
+  ![NVS](overview/nvs.svg)
   ![攝影機](overview/camera.svg)
 
 - **產品 icon 一樣的型號畫成一樣**：ECW220S／230S／336、ECW212L／516L、ECW526／536、ECW201L-AC／201L-POE 的 icon 是同一張，線稿也一樣。交換器 ECS2512／5512、ECS2512FP／5512FP、ECS1528P／1528FP、ECS1552P／1552FP／2552FP、ESG510／610 在 96 px 分不出差別，也畫成一樣。
