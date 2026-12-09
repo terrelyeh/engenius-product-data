@@ -24,7 +24,8 @@ data/
   cameras.json        攝影機規格：視角、解析度、串流寬高、紅外線、DORI、對應的圖
 schema/
   cameras.schema.json 欄位定義
-product-icons/        官方產品 icon（來自公司 icon 簡報 V3.0）：<型號>_front.png 正面、<型號>_iso.png 斜角
+product-icons/        產品 icon：<型號>_front.png 正面、<型號>_iso.png 斜角
+                      大多來自公司 icon 簡報 V3.0；新型號用產品照片產生（.claude/skills/product-icon/）
 product-photos/       去背產品照，多角度，長邊最多 1600 px：<類別>/<型號>_<角度>.png
 line-art/             大線稿，每個型號一張：<型號>.svg（畫法與用法見 line-art/README.md）
 line-art-iso/         等角斜視線稿：大圖、小圖，淺色、深色（見 line-art-iso/README.md）
@@ -64,6 +65,7 @@ tools/check.py        檢查規格檔與圖檔
 - **檔名一律小寫**：`<型號>_<角度>.png`。網站伺服器分大小寫。
 - **推上去會自動檢查**：`python3 tools/check.py`，必填欄位、數字範圍、圖檔存在、檔名小寫。
 - **每次加型號或改規格**：在 `CHANGELOG.md` 加一行。
+- **新型號的圖**：先用 product-icon skill 從產品照片做產品 icon，再用 line-art skill 畫線稿。
 
 ## 使用範圍
 
