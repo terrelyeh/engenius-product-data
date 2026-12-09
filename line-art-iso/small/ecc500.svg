@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" fill="none" stroke="var(--ill-line, #4a5568)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M7.7 34.9A40.3 23.3 0 0 1 88.3 34.9L82.7 58.6A34.7 20 0 0 1 13.3 58.6Z" fill="var(--ill-fill, #ffffff)"/>
+<ellipse cx="48" cy="58.6" rx="34.7" ry="20" fill="var(--ill-top, #efe9dc)" stroke-width="1.1"/>
+<path d="M22.2 58.6A25.8 14.9 0 0 1 73.8 58.6A25.8 25.8 0 0 1 22.2 58.6Z" fill="var(--ill-fill, #ffffff)" stroke="none"/>
+<path d="M73.8 58.6A25.8 25.8 0 0 1 22.2 58.6"/>
+<path d="M22.2 58.6A25.8 14.9 0 0 1 73.8 58.6" stroke-width="1.1"/>
+<path d="M82.7 58.6L88.3 34.9A40.3 23.3 0 0 0 7.7 34.9L13.3 58.6"/>
+<path d="M45.1 62.9L57.5 62.9L60.2 65.5L60.2 78L57.5 80.6L45.1 80.6L42.4 78L42.4 65.5Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1" fill="var(--ill-top, #efe9dc)"/>
+<circle cx="51.3" cy="71.8" r="5.6" fill="var(--ill-fill, #ffffff)"/>
+<circle cx="51.3" cy="71.8" r="2.3" fill="var(--ill-line, #4a5568)" stroke="none"/>
+<path d="M65.2 34.9L71.7 34.9L72.3 34.8L72.9 34.5L73.3 33.9L73.5 33.3L73.4 32.6L73.1 32L72.5 31.6L71.9 31.4L72.2 30.5L72.2 29.6L71.9 28.8L71.3 28L70.6 27.5L69.7 27.3L68.8 27.3L67.9 27.6L67.2 28.2L66.7 28.9L66.5 29.8L66.6 30.7L65.8 30.4L64.9 30.3L64.1 30.6L63.5 31.1L63.1 31.9L63 32.7L63.2 33.5L63.6 34.2L64.3 34.7L65.2 34.9Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+</svg>

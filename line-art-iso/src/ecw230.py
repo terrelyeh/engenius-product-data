@@ -1,0 +1,8 @@
+"""ECW230：icon 與正面線稿都跟 ECW220 相同，iso 畫成一樣。"""
+import importlib.util
+from pathlib import Path
+
+_spec = importlib.util.spec_from_file_location("ecw220_desc", Path(__file__).with_name("ecw220.py"))
+_mod = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_mod)
+draw = _mod.draw

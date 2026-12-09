@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none" stroke="#4a5568" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<!-- 由 tools/build_iso_exports.py 從 line-art-iso/large/ecs1528t.svg 產生（light），不要手改 -->
+<path d="M102.3 170.3L222.6 100.8L132.3 48.7L12 118.2Z" fill="#efe9dc" stroke="none"/>
+<path d="M102.3 188.2L102.3 170.3L12 118.2L12 136.1Z" fill="#efe9dc" stroke="none"/>
+<path d="M102.3 188.2L222.6 118.7L222.6 100.8L102.3 170.3Z" fill="#ffffff" stroke="none"/>
+<path d="M12 118.2L102.3 170.3L222.6 100.8M102.3 170.3L102.3 188.2" stroke-width="1.1"/>
+<path d="M102.3 188.2L222.6 118.7L222.6 100.8L132.3 48.7L12 118.2L12 136.1Z"/>
+<path d="M97.8 172.8L101.3 170.8C101.8 170.5 102.3 170.8 102.3 171.4L102.3 187.1C102.3 187.7 101.8 188.4 101.3 188.8L97.8 190.8C97.3 191.1 96.8 190.8 96.8 190.2L96.8 174.5C96.8 173.9 97.3 173.1 97.8 172.8Z" fill="#efe9dc"/>
+<circle cx="99.5" cy="176.8" r="0.9" fill="#8a94a3" stroke="none"/>
+<circle cx="99.5" cy="184.7" r="0.9" fill="#8a94a3" stroke="none"/>
+<path d="M223.6 100.2L227 98.2C227.6 97.9 228 98.2 228 98.8L228 114.5C228 115.1 227.6 115.8 227 116.2L223.6 118.2C223 118.5 222.6 118.2 222.6 117.6L222.6 101.9C222.6 101.3 223 100.5 223.6 100.2Z" fill="#efe9dc"/>
+<circle cx="225.3" cy="104.2" r="0.9" fill="#8a94a3" stroke="none"/>
+<circle cx="225.3" cy="112.1" r="0.9" fill="#8a94a3" stroke="none"/>
+<path d="M105 172.9L112.7 168.4" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M115.5 167.2L122 163.5" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M116.4 170.7L121.3 167.9C121.4 167.8 121.5 167.9 121.5 168L121.5 173.5C121.5 173.6 121.4 173.8 121.3 173.9L116.4 176.7C116.2 176.8 116.1 176.7 116.1 176.6L116.1 171.1C116.1 171 116.2 170.8 116.4 170.7Z" stroke="#8a94a3" stroke-width="1.1" fill="#ffffff"/>
+<path d="M118 172.4L118.4 172.1L118.4 171.7L119.2 171.2L119.2 171.6L119.7 171.4L119.7 172.7L118 173.6Z" stroke="#8a94a3" stroke-width="0.8" fill="#efe9dc"/>
+<circle cx="124.7" cy="166.9" r="0.5" fill="#0277BD" stroke="none"/>
+<circle cx="124.7" cy="168.8" r="0.5" fill="#8a94a3" stroke="none"/>
+<circle cx="127.2" cy="169" r="0.5" fill="#8a94a3" stroke="none"/>
+<path d="M131.6 157.6L161.5 140.3L161.5 150.5L131.6 167.8Z" stroke="#8a94a3" stroke-width="1.1" fill="#ffffff"/>
+<path d="M131.6 161.9L161.5 144.6L161.5 146.2L131.6 163.5Z" stroke="#8a94a3" stroke-width="1.1" fill="#efe9dc"/>
+<path d="M136.6 154.7L136.6 164.9M141.6 151.8L141.6 162M146.6 148.9L146.6 159.1M151.6 146.1L151.6 156.2M156.6 143.2L156.6 153.4" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M164.2 138.8L194.1 121.5L194.1 131.7L164.2 148.9Z" stroke="#8a94a3" stroke-width="1.1" fill="#ffffff"/>
+<path d="M164.2 143L194.1 125.8L194.1 127.4L164.2 144.7Z" stroke="#8a94a3" stroke-width="1.1" fill="#efe9dc"/>
+<path d="M169.2 135.9L169.2 146M174.2 133L174.2 143.2M179.2 130.1L179.2 140.3M184.2 127.2L184.2 137.4M189.2 124.4L189.2 134.5" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M197.5 125.4L217.5 113.8L217.5 117.8L197.5 129.3Z" stroke="#8a94a3" stroke-width="1.1" fill="#ffffff"/>
+<path d="M202.5 122.5L202.5 126.4M207.5 119.6L207.5 123.5M212.5 116.7L212.5 120.6" stroke="#8a94a3" stroke-width="1.1"/>
+<circle cx="200.9" cy="121.9" r="0.4" fill="#8a94a3" stroke="none"/>
+<circle cx="205.8" cy="119" r="0.4" fill="#8a94a3" stroke="none"/>
+<circle cx="210.8" cy="116.1" r="0.4" fill="#8a94a3" stroke="none"/>
+<circle cx="215.8" cy="113.3" r="0.4" fill="#8a94a3" stroke="none"/>
+</svg>

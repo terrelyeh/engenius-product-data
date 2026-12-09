@@ -137,7 +137,13 @@ iso 不需要新的顏色角色，用原本五個：
 |---|---|---|
 | `d.box(w, depth, h)` | 交換器、Gateway、NVS、PoE 擴充 | 實機比例；回傳盒子，`.front(px_w, px_top=0, px_left=0)` 取正面畫筆 |
 | `d.plate(w, h, depth, r)` | 吸頂 AP（直立圓角板） | 正面寬高、厚度、圓角（比例）；`.front(px_w)` 取正面畫筆、`.bevel(inset)` 導角線 |
-| `d.dome(height, rim, bubble)` | 半球攝影機 | 以頂座半徑為 1；`.lens(dx, dy)`、`.cloud(dx, dy)` |
+| `d.dome(height, rim, bubble)` | 半球攝影機 | 以頂座半徑為 1；`.lens(dx, dy)`、`.cloud(dx, dy)`；變焦機種用 `.lens_zoom(...)`（切角方框外圈，例 `ecc500`） |
+| `d.shell(w, h, depth, r, bulge=0, base=None)` | 枕形、圓形、背後有底座的吸頂 AP | 用法同 `plate`；`bulge>0` 四邊微鼓、`r=0.5` 圓形、`base=(內縮, 厚度)` 背後底座（例 `ecw130`、`ecw120`） |
+| `d.slab(w, depth, h, r)` | 平放的圓角扁盒（桌上型 AP） | `.top(px_w, px_top, px_left)` 畫頂面、`.front(...)` 畫靠觀看者的端面；頂面是主面，填 `--ill-fill`（例 `ecw215`） |
+| `d.rack(w, depth, h, ear=0.045)` | 機架型交換器 | 同 `box`，左右多一片 `--ill-top` 耳朵，大圖有螺絲孔（例 `ecs1528p`） |
+| `d.bullet(**kw)` | 槍型攝影機 | 壁座→支臂→機身→前遮罩；`.front(px_w)` 取鏡頭面畫筆、`.side_dash()`、`.side_dot()` 畫側面字樣與燈（例 `ecc120`） |
+
+`box`、`plate` 可加 `top=`、`bottom=`：機身上下多出來的高度（天線、接頭），一起算進縮放置中。戶外 AP 用 `body.antenna(fx, fd, length, up=True)` 畫天線（`fx`、`fd` 是寬度、厚度上 0–1 的位置，`length` 以機身高為 1）、`body.block(...)` 畫防水接頭；4 款戶外 AP 共用 `src/_outdoor.py`（`_` 開頭的檔不會被當成型號）。
 
 `front(px_w, px_top)`：`px_w` 是正面圖上正面的寬（像素），`px_top` 是正面上緣在圖上的 y。之後所有座標都直接用正面圖的像素。
 
@@ -157,6 +163,9 @@ iso 不需要新的顏色角色，用原本五個：
 | `f.dash(x0, x1, y)` | 字樣短線（Logo 字、型號字） |
 | `f.cloud(cx, cy, width)` | 雲標誌＋下方字樣短線（`wordmark=False` 不加） |
 | `f.line(x0, y0, x1, y1, w=0.8)` | 細線（鉸鏈、把手） |
+| `f.hbar(x0, x1, y, on=True)` | AP 上緣的長橫條燈 |
+| `f.port_rows(xs, rows, w, group="slot")` | 多列埠共用一個埠槽；`rows` 是 `[(y0, y1, down), …]`，`down=True` 那列缺口朝下（例 `esg620`） |
+| `f.grid(x0, y0, x1, y1, cols, rows=1, bar=None, small=None)` | 兩列的密集埠畫成一整格：外框＋直分隔線，`bar=(y0, y1)` 中間燈條；小圖改成 `small` 格實心塊（例 `ecs1552p`）。會檢查留縫 |
 
 框裡的開口（Console、SFP、USB）會自動縮到留得出縫，放不下就只畫框。
 
@@ -199,7 +208,11 @@ python3 .claude/skills/line-art/scripts/iso.py line-art-iso/src/esg320.py --out 
 
 ### iso.py 還沒有 helper 的東西
 
-機架型交換器的耳朵、戶外 AP 的天線與防水接頭、槍型攝影機、碟形天線。第一次遇到時先在 iso.py 加 helper（照現有的寫法：外型類別放 `Drawing` 底下、正面元件放 `Face` 底下），畫一張給使用者看過，再把規則補進這份文件。
+橋接設備的碟形天線與抱桿支架。第一次遇到時先在 iso.py 加 helper（外型類別掛在 `Drawing` 底下、正面元件掛在 `Face` 底下，放在「執行描述檔」那段之前），畫一張給使用者看過，再把規則補進這份文件。
+
+### 同款畫成一樣
+
+正面線稿畫成一樣的型號，描述檔直接載入另一份（例 `ecw230.py` 載入 `ecw220.py`、`esg610.py` 載入 `esg510.py`），不要複製兩份。
 
 ## 9. 做完要跑的程式
 

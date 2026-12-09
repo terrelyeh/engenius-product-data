@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none" stroke="#4a5568" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<!-- 由 tools/build_iso_exports.py 從 line-art-iso/large/ecs5512f.svg 產生（light），不要手改 -->
+<path d="M98.2 166.7L228 91.7L141.8 42L12 116.9Z" fill="#efe9dc" stroke="none"/>
+<path d="M98.2 198L98.2 166.7L12 116.9L12 148.3Z" fill="#efe9dc" stroke="none"/>
+<path d="M98.2 198L228 123.1L228 91.7L98.2 166.7Z" fill="#ffffff" stroke="none"/>
+<path d="M12 116.9L98.2 166.7L228 91.7M98.2 166.7L98.2 198" stroke-width="1.1"/>
+<path d="M98.2 198L228 123.1L228 91.7L141.8 42L12 116.9L12 148.3Z"/>
+<path d="M103 171.5L114 165.2" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M101.8 168.4L223.9 97.9C224.6 97.5 225.2 97.8 225.2 98.6L225.2 120.1C225.2 120.9 224.6 121.9 223.9 122.3L101.8 192.8C101.1 193.2 100.5 192.9 100.5 192L100.5 170.6C100.5 169.8 101.1 168.8 101.8 168.4Z" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M115.6 172L124.3 167C124.5 166.9 124.7 167 124.7 167.2L124.7 176.8C124.7 177.1 124.5 177.3 124.3 177.5L115.6 182.5C115.4 182.6 115.3 182.5 115.3 182.3L115.3 172.7C115.3 172.4 115.4 172.1 115.6 172Z" stroke="#8a94a3" stroke-width="1.1" fill="#ffffff"/>
+<path d="M117.1 174.8L118.7 173.9L118.7 172.4L121.3 170.9L121.3 172.4L122.8 171.5L122.8 176.2L117.1 179.5Z" stroke="#8a94a3" stroke-width="0.8" fill="#efe9dc"/>
+<path d="M132.3 167.4L133.6 166.7" stroke="#0277BD" stroke-width="1.4"/>
+<path d="M132.3 170.9L133.6 170.1" stroke="#8a94a3" stroke-width="1.4"/>
+<circle cx="142.6" cy="164" r="0.5" fill="#8a94a3" stroke="none"/>
+<path d="M153.9 141.9L207 111.2L207 129.4L153.9 160.1Z" stroke="#8a94a3" stroke-width="1.1" fill="#ffffff"/>
+<path d="M153.9 148.8L207 118.1L207 122.7L153.9 153.4Z" stroke="#8a94a3" stroke-width="0.8" fill="#efe9dc"/>
+<path d="M162.7 136.8L162.7 143.6" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M162.7 148.3L162.7 155" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M171.6 131.6L171.6 138.5" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M171.6 143.2L171.6 149.8" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M180.4 126.5L180.4 133.4" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M180.4 138L180.4 144.7" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M189.3 121.4L189.3 128.3" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M189.3 132.9L189.3 139.6" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M198.2 116.3L198.2 123.2" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M198.2 127.8L198.2 134.5" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M155.9 143.1L160.7 140.3L160.7 142.5L155.9 145.2Z" stroke="#8a94a3" stroke-width="0.8" fill="#efe9dc"/>
+<path d="M155.9 154.6L160.7 151.8L160.7 153.8L155.9 156.5Z" stroke="#8a94a3" stroke-width="0.8" fill="#efe9dc"/>
+<path d="M164.8 137.9L169.5 135.2L169.5 137.3L164.8 140.1Z" stroke="#8a94a3" stroke-width="0.8" fill="#efe9dc"/>
+<path d="M164.8 149.5L169.5 146.7L169.5 148.7L164.8 151.4Z" stroke="#8a94a3" stroke-width="0.8" fill="#efe9dc"/>
+<path d="M173.6 132.8L178.4 130.1L178.4 132.2L173.6 135Z" stroke="#8a94a3" stroke-width="0.8" fill="#efe9dc"/>
+<path d="M173.6 144.3L178.4 141.6L178.4 143.5L173.6 146.3Z" stroke="#8a94a3" stroke-width="0.8" fill="#efe9dc"/>
+<path d="M182.5 127.7L187.2 125L187.2 127.1L182.5 129.9Z" stroke="#8a94a3" stroke-width="0.8" fill="#efe9dc"/>
+<path d="M182.5 139.2L187.2 136.5L187.2 138.4L182.5 141.2Z" stroke="#8a94a3" stroke-width="0.8" fill="#efe9dc"/>
+<path d="M191.4 122.6L196.1 119.9L196.1 122L191.4 124.7Z" stroke="#8a94a3" stroke-width="0.8" fill="#efe9dc"/>
+<path d="M191.4 134.1L196.1 131.4L196.1 133.3L191.4 136.1Z" stroke="#8a94a3" stroke-width="0.8" fill="#efe9dc"/>
+<path d="M200.2 117.5L205 114.7L205 116.9L200.2 119.6Z" stroke="#8a94a3" stroke-width="0.8" fill="#efe9dc"/>
+<path d="M200.2 129L205 126.3L205 128.2L200.2 130.9Z" stroke="#8a94a3" stroke-width="0.8" fill="#efe9dc"/>
+</svg>
