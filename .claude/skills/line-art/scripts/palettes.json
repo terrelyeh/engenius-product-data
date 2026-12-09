@@ -1,0 +1,8 @@
+{
+  "_note": "線稿色調。每組是 --ill-* 變數的值；線稿本身不寫死顏色，換色調只要換這組值。default 就是 SVG 裡的備用色。",
+  "default": { "name": "預設（淺色）", "bg": "#fbfbfc", "line": "#4a5568", "top": "#efe9dc", "fill": "#ffffff", "detail": "#8a94a3", "led": "#0277BD" },
+  "dark": { "name": "深色", "bg": "#1b2130", "line": "#c9d2e0", "top": "#2f3a4f", "fill": "#242c3d", "detail": "#7f8ba0", "led": "#6aa8ff" },
+  "brand": { "name": "品牌藍", "bg": "#f2f7fc", "line": "#0b4f8a", "top": "#d6e8f7", "fill": "#ffffff", "detail": "#5b8fbf", "led": "#0277BD" },
+  "cool": { "name": "冷灰", "bg": "#f6f7f9", "line": "#3d4656", "top": "#e4e8ee", "fill": "#ffffff", "detail": "#98a2b3", "led": "#2f80ed" },
+  "print": { "name": "單色列印", "bg": "#ffffff", "line": "#222222", "top": "#ffffff", "fill": "#ffffff", "detail": "#666666", "led": "#222222" }
+}
