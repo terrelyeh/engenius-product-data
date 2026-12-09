@@ -1,0 +1,363 @@
+{
+  "schema": 1,
+  "updated": "2026-12-09",
+  "source": "EnGenius 產品規格（SpecHub 技術規格頁，2026-12-09 查）；stream 是 Cloud 即時影像實測的串流解析度",
+  "notes": {
+    "fov": "度。定焦一個值；變焦是 [廣角, 望遠]",
+    "dori_m": "公尺，規格書的 DORI 距離；變焦是 [廣角, 望遠]",
+    "stream": "Cloud 串流實際寬高（DORI 換算用），不一定等於感測器最高解析度",
+    "storage_gb": "機身內建儲存；null 表示沒有（Z 型號錄到外部儲存）"
+  },
+  "cameras": [
+    {
+      "model": "ECC100",
+      "name": "Cam5MP Dome IP67 256GB",
+      "type": "dome",
+      "outdoor": true,
+      "lens": {
+        "kind": "fixed",
+        "focal_mm": [
+          3.16
+        ]
+      },
+      "zoom": null,
+      "fov": {
+        "h": [
+          102
+        ],
+        "v": [
+          71.6
+        ],
+        "d": [
+          132
+        ]
+      },
+      "resolution": "2592x1944",
+      "stream": "1600x1200",
+      "ir_m": 20,
+      "ip": "IP67",
+      "ik": "IK10",
+      "storage_gb": 256,
+      "power": "802.3af",
+      "dori_m": {
+        "detect": [
+          25.9
+        ],
+        "observe": [
+          10.3
+        ],
+        "recognize": [
+          5.2
+        ],
+        "identify": [
+          2.6
+        ]
+      },
+      "images": {
+        "icon_iso": "product-icons/ecc100_iso.png",
+        "icon_front": "product-icons/ecc100_front.png",
+        "photos": [
+          "product-photos/camera/ecc100_front.png",
+          "product-photos/camera/ecc100_angle.png",
+          "product-photos/camera/ecc100_ceiling.png"
+        ],
+        "line": null
+      }
+    },
+    {
+      "model": "ECC100Z",
+      "name": "Cam5MP Dome IP67",
+      "type": "dome",
+      "outdoor": true,
+      "lens": {
+        "kind": "fixed",
+        "focal_mm": [
+          3.16
+        ]
+      },
+      "zoom": null,
+      "fov": {
+        "h": [
+          102
+        ],
+        "v": [
+          71.6
+        ],
+        "d": [
+          132
+        ]
+      },
+      "resolution": "2592x1944",
+      "stream": "1600x1200",
+      "ir_m": 20,
+      "ip": "IP67",
+      "ik": "IK10",
+      "storage_gb": null,
+      "power": "802.3af",
+      "dori_m": {
+        "detect": [
+          25.9
+        ],
+        "observe": [
+          10.3
+        ],
+        "recognize": [
+          5.2
+        ],
+        "identify": [
+          2.6
+        ]
+      },
+      "images": {
+        "icon_iso": "product-icons/ecc100_iso.png",
+        "icon_front": "product-icons/ecc100_front.png",
+        "photos": [
+          "product-photos/camera/ecc100_front.png",
+          "product-photos/camera/ecc100_angle.png",
+          "product-photos/camera/ecc100_ceiling.png"
+        ],
+        "line": null
+      }
+    },
+    {
+      "model": "ECC120",
+      "name": "Cam5MP Bullet IP66 256GB",
+      "type": "bullet",
+      "outdoor": true,
+      "lens": {
+        "kind": "fixed",
+        "focal_mm": [
+          4
+        ]
+      },
+      "zoom": null,
+      "fov": {
+        "h": [
+          78
+        ],
+        "v": [
+          56
+        ],
+        "d": [
+          103
+        ]
+      },
+      "resolution": "2592x1944",
+      "stream": "1600x1200",
+      "ir_m": 30,
+      "ip": "IP66",
+      "ik": null,
+      "storage_gb": 256,
+      "power": "802.3af",
+      "dori_m": {
+        "detect": [
+          39.5
+        ],
+        "observe": [
+          15.7
+        ],
+        "recognize": [
+          7.9
+        ],
+        "identify": [
+          4.0
+        ]
+      },
+      "images": {
+        "icon_iso": "product-icons/ecc120_iso.png",
+        "icon_front": "product-icons/ecc120_front.png",
+        "photos": [
+          "product-photos/camera/ecc120_angle.png",
+          "product-photos/camera/ecc120_angle-alt.png",
+          "product-photos/camera/ecc120_side.png"
+        ],
+        "line": null
+      }
+    },
+    {
+      "model": "ECC120Z",
+      "name": "Cam5MP Bullet IP66",
+      "type": "bullet",
+      "outdoor": true,
+      "lens": {
+        "kind": "fixed",
+        "focal_mm": [
+          4
+        ]
+      },
+      "zoom": null,
+      "fov": {
+        "h": [
+          78
+        ],
+        "v": [
+          56
+        ],
+        "d": [
+          103
+        ]
+      },
+      "resolution": "2592x1944",
+      "stream": "1600x1200",
+      "ir_m": 30,
+      "ip": "IP66",
+      "ik": null,
+      "storage_gb": null,
+      "power": "802.3af",
+      "dori_m": {
+        "detect": [
+          39.5
+        ],
+        "observe": [
+          15.7
+        ],
+        "recognize": [
+          7.9
+        ],
+        "identify": [
+          4.0
+        ]
+      },
+      "images": {
+        "icon_iso": "product-icons/ecc120_iso.png",
+        "icon_front": "product-icons/ecc120_front.png",
+        "photos": [
+          "product-photos/camera/ecc120_angle.png",
+          "product-photos/camera/ecc120_angle-alt.png",
+          "product-photos/camera/ecc120_side.png"
+        ],
+        "line": null
+      }
+    },
+    {
+      "model": "ECC500",
+      "name": "Cam8MP Dome IP67 512GB",
+      "type": "dome",
+      "outdoor": true,
+      "lens": {
+        "kind": "varifocal",
+        "focal_mm": [
+          3.2,
+          10.5
+        ]
+      },
+      "zoom": {
+        "optical": 3,
+        "motorized": true,
+        "autofocus": true
+      },
+      "fov": {
+        "h": [
+          108.1,
+          30.3
+        ],
+        "v": [
+          56.3,
+          17.1
+        ],
+        "d": [
+          130.9,
+          34.8
+        ]
+      },
+      "resolution": "3840x2160",
+      "stream": "3840x2160",
+      "ir_m": 30,
+      "ip": "IP67",
+      "ik": "IK10",
+      "storage_gb": 512,
+      "power": "802.3at",
+      "dori_m": {
+        "detect": [
+          55.7,
+          283.6
+        ],
+        "observe": [
+          22.1,
+          112.6
+        ],
+        "recognize": [
+          11.1,
+          56.7
+        ],
+        "identify": [
+          5.6,
+          28.4
+        ]
+      },
+      "images": {
+        "icon_iso": "product-icons/ecc500_iso.png",
+        "icon_front": "product-icons/ecc500_front.png",
+        "photos": [
+          "product-photos/camera/ecc500_angle.png"
+        ],
+        "line": null
+      }
+    },
+    {
+      "model": "ECC500Z",
+      "name": "Cam8MP Dome IP67 NS",
+      "type": "dome",
+      "outdoor": true,
+      "lens": {
+        "kind": "varifocal",
+        "focal_mm": [
+          3.2,
+          10.5
+        ]
+      },
+      "zoom": {
+        "optical": 3,
+        "motorized": true,
+        "autofocus": true
+      },
+      "fov": {
+        "h": [
+          108.1,
+          30.3
+        ],
+        "v": [
+          56.3,
+          17.1
+        ],
+        "d": [
+          130.9,
+          34.8
+        ]
+      },
+      "resolution": "3840x2160",
+      "stream": "3840x2160",
+      "ir_m": 30,
+      "ip": "IP67",
+      "ik": "IK10",
+      "storage_gb": null,
+      "power": "802.3at",
+      "dori_m": {
+        "detect": [
+          55.7,
+          283.6
+        ],
+        "observe": [
+          22.1,
+          112.6
+        ],
+        "recognize": [
+          11.1,
+          56.7
+        ],
+        "identify": [
+          5.6,
+          28.4
+        ]
+      },
+      "images": {
+        "icon_iso": "product-icons/ecc500_iso.png",
+        "icon_front": "product-icons/ecc500_front.png",
+        "photos": [
+          "product-photos/camera/ecc500_angle.png"
+        ],
+        "line": null
+      }
+    }
+  ]
+}
