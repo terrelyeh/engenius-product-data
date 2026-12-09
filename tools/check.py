@@ -36,6 +36,10 @@ for p in ROOT.rglob("*"):
 import subprocess
 r = subprocess.run([sys.executable, str(ROOT / "tools/build_overview.py"), "--check"], capture_output=True, text=True)
 need(r.returncode == 0, (r.stdout.strip() or r.stderr.strip()).removeprefix("✗ "))
+r = subprocess.run([sys.executable, str(ROOT / ".claude/skills/line-art/scripts/iso.py"), "--all", "--check"], capture_output=True, text=True)
+need(r.returncode == 0, (r.stdout.strip() or r.stderr.strip()).removeprefix("✗ "))
+r = subprocess.run([sys.executable, str(ROOT / "tools/build_iso_exports.py"), "--check"], capture_output=True, text=True)
+need(r.returncode == 0, (r.stdout.strip() or r.stderr.strip()).removeprefix("✗ "))
 
 if errors:
     print("\n".join("✗ " + e for e in errors)); sys.exit(1)
