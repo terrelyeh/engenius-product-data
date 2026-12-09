@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 150" width="512" height="150" font-family="-apple-system, 'Segoe UI', 'Noto Sans TC', sans-serif">
+<!-- 由 tools/build_overview.py 產生，不要手改 -->
+<text x="16" y="38" font-size="18" font-weight="600" fill="var(--ill-line, #4a5568)">Gateway・4 款</text>
+<svg x="28" y="56" xmlns="http://www.w3.org/2000/svg" viewBox="0 28 96 40" width="96" height="40" fill="none" stroke="var(--ill-line, #4a5568)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M86 40 82 36H9V52L13 55" fill="var(--ill-top, #efe9dc)"/><path d="M14 41 9.5 36.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="13" y="40" width="74" height="16" rx="1.5" fill="var(--ill-fill, #ffffff)"/>
+<path d="M16 44h5.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<circle cx="24.5" cy="44" r="0.9" fill="var(--ill-led, #0277BD)" stroke="none"/><circle cx="24.5" cy="47" r="0.9" fill="var(--ill-detail, #8a94a3)" stroke="none"/><circle cx="24.5" cy="50" r="0.9" fill="var(--ill-detail, #8a94a3)" stroke="none"/><circle cx="24.5" cy="53" r="0.9" fill="var(--ill-detail, #8a94a3)" stroke="none"/>
+<rect x="28" y="44.9" width="5.6" height="6.4" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="35.9" y="44.9" width="2.6" height="6.4" rx="0.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="40.8" y="46.6" width="6.2" height="4.2" rx="0.6" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="49.3" y="42.6" width="33.4" height="11" rx="0.8" fill="var(--ill-top, #efe9dc)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="51.6" y="44.9" width="5.4" height="6.4" rx="0.8" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="59.4" y="44.9" width="5.4" height="6.4" rx="0.8" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="67.2" y="44.9" width="5.4" height="6.4" rx="0.8" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="75" y="44.9" width="5.4" height="6.4" rx="0.8" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+</svg>
+<text x="76" y="116" font-size="12" text-anchor="middle" fill="var(--ill-line, #4a5568)">ESG320</text>
+<svg x="148" y="56" xmlns="http://www.w3.org/2000/svg" viewBox="0 28 96 40" width="96" height="40" fill="none" stroke="var(--ill-line, #4a5568)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M86 40 82 36H9V52L13 55" fill="var(--ill-top, #efe9dc)"/><path d="M14 41 9.5 36.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="13" y="40" width="74" height="16" rx="1.5" fill="var(--ill-fill, #ffffff)"/>
+<path d="M16 44h5.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<circle cx="24.5" cy="44" r="0.9" fill="var(--ill-led, #0277BD)" stroke="none"/><circle cx="24.5" cy="47" r="0.9" fill="var(--ill-detail, #8a94a3)" stroke="none"/><circle cx="24.5" cy="50" r="0.9" fill="var(--ill-detail, #8a94a3)" stroke="none"/><circle cx="24.5" cy="53" r="0.9" fill="var(--ill-detail, #8a94a3)" stroke="none"/>
+<rect x="29" y="44.9" width="5.8" height="6.4" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="38.4" y="48.3" width="5.6" height="3" rx="0.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="49.3" y="42.6" width="33.4" height="11" rx="0.8" fill="var(--ill-top, #efe9dc)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="51.6" y="44.9" width="5.4" height="6.4" rx="0.8" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="59.4" y="44.9" width="5.4" height="6.4" rx="0.8" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="67.2" y="44.9" width="5.4" height="6.4" rx="0.8" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="75" y="44.9" width="5.4" height="6.4" rx="0.8" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+</svg>
+<text x="196" y="116" font-size="12" text-anchor="middle" fill="var(--ill-line, #4a5568)">ESG510</text>
+<svg x="268" y="56" xmlns="http://www.w3.org/2000/svg" viewBox="0 28 96 40" width="96" height="40" fill="none" stroke="var(--ill-line, #4a5568)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M86 40 82 36H9V52L13 55" fill="var(--ill-top, #efe9dc)"/><path d="M14 41 9.5 36.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="13" y="40" width="74" height="16" rx="1.5" fill="var(--ill-fill, #ffffff)"/>
+<path d="M16 44h5.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<circle cx="24.5" cy="44" r="0.9" fill="var(--ill-led, #0277BD)" stroke="none"/><circle cx="24.5" cy="47" r="0.9" fill="var(--ill-detail, #8a94a3)" stroke="none"/><circle cx="24.5" cy="50" r="0.9" fill="var(--ill-detail, #8a94a3)" stroke="none"/><circle cx="24.5" cy="53" r="0.9" fill="var(--ill-detail, #8a94a3)" stroke="none"/>
+<rect x="29" y="44.9" width="5.8" height="6.4" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="38.4" y="48.3" width="5.6" height="3" rx="0.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="49.3" y="42.6" width="33.4" height="11" rx="0.8" fill="var(--ill-top, #efe9dc)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="51.6" y="44.9" width="5.4" height="6.4" rx="0.8" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="59.4" y="44.9" width="5.4" height="6.4" rx="0.8" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="67.2" y="44.9" width="5.4" height="6.4" rx="0.8" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="75" y="44.9" width="5.4" height="6.4" rx="0.8" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+</svg>
+<text x="316" y="116" font-size="12" text-anchor="middle" fill="var(--ill-line, #4a5568)">ESG610</text>
+<svg x="388" y="56" xmlns="http://www.w3.org/2000/svg" viewBox="0 28 96 40" width="96" height="40" fill="none" stroke="var(--ill-line, #4a5568)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M91 38 87 34H4V52L8 55" fill="var(--ill-top, #efe9dc)"/><path d="M9 39 4.5 34.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="8" y="38" width="84" height="18" rx="1.5" fill="var(--ill-fill, #ffffff)"/>
+<path d="M11 42h5.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<circle cx="12" cy="47" r="0.9" fill="var(--ill-led, #0277BD)" stroke="none"/><circle cx="12" cy="50" r="0.9" fill="var(--ill-detail, #8a94a3)" stroke="none"/><circle cx="12" cy="53" r="0.9" fill="var(--ill-detail, #8a94a3)" stroke="none"/><circle cx="15.5" cy="47" r="0.9" fill="var(--ill-detail, #8a94a3)" stroke="none"/><circle cx="15.5" cy="50" r="0.9" fill="var(--ill-detail, #8a94a3)" stroke="none"/><circle cx="15.5" cy="53" r="0.9" fill="var(--ill-detail, #8a94a3)" stroke="none"/>
+<rect x="21" y="46.6" width="5.6" height="6.4" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="29.6" y="50" width="5.4" height="3" rx="0.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="37.4" y="41.4" width="6.2" height="4.4" rx="0.6" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="37.4" y="48.2" width="6.2" height="4.4" rx="0.6" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="46" y="40.2" width="32.6" height="14.2" rx="0.8" fill="var(--ill-top, #efe9dc)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="48.3" y="42.5" width="5.2" height="3.6" rx=".6" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/><rect x="55.9" y="42.5" width="5.2" height="3.6" rx=".6" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/><rect x="63.5" y="42.5" width="5.2" height="3.6" rx=".6" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/><rect x="71.1" y="42.5" width="5.2" height="3.6" rx=".6" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/><rect x="48.3" y="48.5" width="5.2" height="3.6" rx=".6" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/><rect x="55.9" y="48.5" width="5.2" height="3.6" rx=".6" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/><rect x="63.5" y="48.5" width="5.2" height="3.6" rx=".6" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/><rect x="71.1" y="48.5" width="5.2" height="3.6" rx=".6" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+</svg>
+<text x="436" y="116" font-size="12" text-anchor="middle" fill="var(--ill-line, #4a5568)">ESG620</text>
+</svg>

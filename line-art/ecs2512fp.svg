@@ -2,16 +2,15 @@
 <path d="M91 39 87 35H4V53L8 56" fill="var(--ill-top, #efe9dc)"/><path d="M9 40 4.5 35.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
 <rect x="8" y="39" width="84" height="18" rx="1.5" fill="var(--ill-fill, #ffffff)"/>
 <path d="M11.9 43h4.9" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<rect x="11.9" y="46" width="5.9" height="6" rx="1" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<circle cx="21.7" cy="44" r="1.1" fill="var(--ill-led, #0277BD)" stroke="none"/><circle cx="21.7" cy="48" r="1.1" fill="var(--ill-detail, #8a94a3)" stroke="none"/><circle cx="21.7" cy="52" r="1.1" fill="var(--ill-detail, #8a94a3)" stroke="none"/>
-<rect x="25.6" y="44.5" width="5.3" height="6.5" rx=".8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<rect x="31.4" y="44.5" width="5.3" height="6.5" rx=".8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<rect x="37.3" y="44.5" width="5.3" height="6.5" rx=".8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<rect x="43.2" y="44.5" width="5.3" height="6.5" rx=".8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<rect x="49" y="44.5" width="5.3" height="6.5" rx=".8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<rect x="54.9" y="44.5" width="5.3" height="6.5" rx=".8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<rect x="60.7" y="44.5" width="5.3" height="6.5" rx=".8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<rect x="66.6" y="44.5" width="5.3" height="6.5" rx=".8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<rect x="74" y="46" width="16" height="4.2" rx=".6" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
-<path d="M78 46v4.2M82 46v4.2M86 46v4.2" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="11.9" y="46" width="4.4" height="6" rx="1" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<circle cx="18.6" cy="44" r="1.1" fill="var(--ill-led, #0277BD)" stroke="none"/><circle cx="18.6" cy="48" r="1.1" fill="var(--ill-detail, #8a94a3)" stroke="none"/><circle cx="18.6" cy="52" r="1.1" fill="var(--ill-detail, #8a94a3)" stroke="none"/>
+<rect x="20.9" y="44.5" width="4.4" height="6.5" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="27.6" y="44.5" width="4.4" height="6.5" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="34.3" y="44.5" width="4.4" height="6.5" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="41" y="44.5" width="4.4" height="6.5" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="47.7" y="44.5" width="4.4" height="6.5" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="54.4" y="44.5" width="4.4" height="6.5" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="61.1" y="44.5" width="4.4" height="6.5" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="67.8" y="44.5" width="4.4" height="6.5" rx="0.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="75.2" y="46" width="14.4" height="4.2" rx="0.6" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/><path d="M78.8 46v4.2M82.4 46v4.2M86 46v4.2" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
 </svg>
