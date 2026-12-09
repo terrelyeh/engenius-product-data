@@ -33,6 +33,10 @@ for p in ROOT.rglob("*"):
     if p.is_file() and ".git" not in p.parts and p.suffix.lower() in {".png", ".svg", ".jpg", ".webp"}:
         need(p.name == p.name.lower(), f"檔名要小寫：{p.relative_to(ROOT)}")
 
+import subprocess
+r = subprocess.run([sys.executable, str(ROOT / "tools/build_overview.py"), "--check"], capture_output=True, text=True)
+need(r.returncode == 0, (r.stdout.strip() or r.stderr.strip()).removeprefix("✗ "))
+
 if errors:
     print("\n".join("✗ " + e for e in errors)); sys.exit(1)
 print(f"✓ {len(seen)} 台攝影機，圖檔都在")

@@ -1,5 +1,6 @@
 # 更新紀錄
 
+- 2026-12-09：補完交換器線稿 22 款（含重畫 ECS2510FP）：機身改扁、厚度改成往左上的頂面與左側面，跟 AP 的厚度同在左邊；加產品線總覽圖 `line-art/overview/`（`tools/build_overview.py` 產生，`tools/check.py` 會檢查是否過期）。
 - 2026-12-09：補完 AP 線稿（枕形、桌上、壁插、戶外共 10 款），AP 19 款都有了；skill 補上這幾類的畫法。
 - 2026-12-09：加線稿 skill（`.claude/skills/line-art/`：畫法、5 組色調、檢查與預覽腳本）；補 8 個吸頂 AP 的線稿；標誌改成雲的輪廓、半球攝影機鏡頭簡化、ECW536 改正方形。
 - 2026-12-09：線稿定案分兩套：大線稿每個型號一張（ECC100、ECC120、ECC500、ECW536、ECS2510FP，Z 型號共用），規格檔 `images.line` 指過去；小圖按類型畫（`icons/small/camera-dome／bullet／fisheye／generic.svg`），因為小尺寸時同類型的型號分不出來。
