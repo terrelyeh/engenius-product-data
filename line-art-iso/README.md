@@ -13,7 +13,7 @@
 
 - **兩種尺寸**：大圖 240×240，細節完整（RJ45 開口、SFP、指示燈、按鈕）；小圖 96×96，細節精簡（埠變實心塊、燈留一兩顆），縮小也看得清楚。
 - **兩種顏色**：淺色、深色。`export/` 裡的顏色是寫死的，任何軟體都能直接用；配色來自 `.claude/skills/line-art/scripts/palettes.json` 的 `default` 和 `dark`。
-- **目前有**：AP 19 款、交換器 22 款、Gateway 4 款、攝影機 3 款（ECC100、ECC500 半球，ECC120 槍型）、NVS 2 款、戶外橋接 5 款（EOC600、610、655、655-C18、655-C23）。
+- **目前有**：AP 19 款、交換器 22 款、Gateway 4 款、攝影機 3 款（ECC100、ECC500 半球，ECC120 槍型）、NVS 2 款、戶外橋接 5 款（EOC600、610、655、655-C18、655-C23）、PoE 延伸器 3 款（EXT1105P、1106、1109P）。
 
 ![AP](overview/ap.svg)
 ![交換器](overview/switch.svg)
@@ -21,6 +21,7 @@
 ![攝影機](overview/camera.svg)
 ![NVS](overview/nvs.svg)
 ![戶外橋接](overview/bridge.svg)
+![PoE 延伸器](overview/extender.svg)
 
 ## 怎麼畫、怎麼改
 
@@ -39,4 +40,4 @@ python3 tools/check.py                                 # 任何一步沒跑都�
 
 ## 估出來的地方
 
-產品 icon 是透視圖，量不準深度。以下是估的，之後有實機尺寸可以改描述檔裡的數字：機架型交換器的厚度（照正面圖算成 1U，比 icon 扁）、ECS6824F／8830F／8854F 的深度、戶外 AP 與 ECW201L 的厚度、NVS 的深度、EOC 各款的厚度。
+產品 icon 是透視圖，量不準深度。以下是估的，之後有實機尺寸可以改描述檔裡的數字：機架型交換器的厚度（照正面圖算成 1U，比 icon 扁）、ECS6824F／8830F／8854F 的深度、戶外 AP 與 ECW201L 的厚度、NVS 的深度、EOC 各款的厚度、EXT 各款的深度。
