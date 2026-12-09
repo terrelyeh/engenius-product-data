@@ -26,7 +26,7 @@ schema/
   cameras.schema.json 欄位定義
 product-icons/        官方產品 icon（來自公司 icon 簡報 V3.0）：<型號>_front.png 正面、<型號>_iso.png 斜角
 product-photos/       去背產品照，多角度，長邊最多 1600 px：<類別>/<型號>_<角度>.png
-product-lines/        產品線稿，每個型號一張（製作中）
+line-art/             產品線稿，每個型號一張（製作中）
 logo/
   engenius/           公司 Logo：SVG＋PNG，black 用在淺底、white 用在深底
   engenius-cloud/     EnGenius Cloud Logo：只有 PNG
