@@ -57,10 +57,28 @@ def check(p: Path):
             warns.append(f"<{tag}> 用了 style／class／matrix：盡量直接寫屬性")
     if n > 45:
         warns.append(f"{n} 個形狀，偏多：大線稿通常 6–30 個")
-    nums = [float(x) for x in re.findall(r"(?<![a-zA-Z#-])-?\d+\.?\d*", " ".join(
-        el.get(k, "") for el in root.iter() for k in ("x", "y", "cx", "cy") if el.get(k)))]
-    if nums and (min(nums) < 0 or max(nums) > 96):
-        errs.append("有形狀的座標在 0–96 外面")
+    out = []
+    f = lambda el, k: float(el.get(k, 0) or 0)
+    for el in root.iter():
+        tag = el.tag.replace(NS, "")
+        if tag == "rect":
+            box = (f(el, "x"), f(el, "y"), f(el, "x") + f(el, "width"), f(el, "y") + f(el, "height"))
+        elif tag == "circle":
+            r = f(el, "r"); box = (f(el, "cx") - r, f(el, "cy") - r, f(el, "cx") + r, f(el, "cy") + r)
+        elif tag == "ellipse":
+            box = (f(el, "cx") - f(el, "rx"), f(el, "cy") - f(el, "ry"), f(el, "cx") + f(el, "rx"), f(el, "cy") + f(el, "ry"))
+        elif tag == "line":
+            box = (min(f(el, "x1"), f(el, "x2")), min(f(el, "y1"), f(el, "y2")), max(f(el, "x1"), f(el, "x2")), max(f(el, "y1"), f(el, "y2")))
+        elif tag == "path":
+            # 只看絕對座標的指令（M、L、H、V 的大寫）；相對座標交給預覽圖檢查
+            pts = [float(v) for c, args in re.findall(r"([MLHV])([^A-Za-z]*)", el.get("d", "")) for v in re.findall(r"-?\d*\.?\d+", args)]
+            box = (min(pts), min(pts), max(pts), max(pts)) if pts else None
+        else:
+            continue
+        if box and (box[0] < 0 or box[1] < 0 or box[2] > 96 or box[3] > 96):
+            out.append(tag)
+    if out:
+        errs.append(f"有形狀超出 0–96 的畫布：{'、'.join(sorted(set(out)))}")
     return errs, warns
 
 
@@ -68,7 +86,7 @@ def main():
     args = [Path(a) for a in sys.argv[1:]] or [ROOT / "line-art"]
     files = []
     for a in args:
-        files += sorted(a.glob("*.svg")) if a.is_dir() else [a]
+        files += sorted(x for x in a.glob("*.svg") if ".sheet" not in x.name) if a.is_dir() else [a]
     bad = 0
     for f in files:
         errs, warns = check(f)

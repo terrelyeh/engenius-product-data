@@ -8,6 +8,9 @@
   python3 preview.py page [<型號>...] --out preview.html [--dir line-art]
       給人看的頁面：可以切換色調（scripts/palettes.json），每張旁邊放產品 icon。不給型號就放全部。
 
+  python3 preview.py icons <型號開頭>... --out icons.png
+      挑範圍、列特徵前用：把產品 icon（斜角＋正面）拼成對照圖，並列出 icon 完全相同的型號。
+
 <型號> 用小寫檔名（例如 ecw536）。--dir 指線稿所在資料夾（預設 repo 的 line-art/，試畫時可以指到暫存資料夾）。
 """
 import argparse, base64, html, json, re, shutil, subprocess, sys, tempfile
@@ -79,20 +82,60 @@ def sheet(models, d, out):
         cells.append(placed(svg, 615, y + 10, 180, PAL["dark"]))
         cells.append(placed(svg, 876, y + 76, 48, PAL["default"]))
     doc = f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">{"".join(cells)}</svg>'
-    out = Path(out)
-    svg_out = out.with_suffix(".svg")
-    svg_out.write_text(doc, encoding="utf-8")
+    to_png(doc, W, Path(out))
+
+
+def to_png(doc, size, out):
+    """SVG 文件轉 PNG。中間檔放暫存資料夾，不留在線稿旁邊（免得被 check_svg 當成線稿）。"""
     if not shutil.which("qlmanage"):
-        print(f"沒有 qlmanage，只輸出 {svg_out}（用瀏覽器開）")
+        alt = out.with_name(out.stem + ".sheet.svg")
+        alt.write_text(doc, encoding="utf-8")
+        print(f"沒有 qlmanage，只輸出 {alt}（用瀏覽器開）")
         return
     with tempfile.TemporaryDirectory() as t:
-        subprocess.run(["qlmanage", "-t", "-s", str(W), "-o", t, str(svg_out)], capture_output=True, timeout=60)
+        src = Path(t) / "sheet.svg"
+        src.write_text(doc, encoding="utf-8")
+        subprocess.run(["qlmanage", "-t", "-s", str(size), "-o", t, str(src)], capture_output=True, timeout=60)
         pngs = list(Path(t).glob("*.png"))
         if not pngs:
-            print(f"轉 PNG 失敗，請用瀏覽器開 {svg_out}")
+            alt = out.with_name(out.stem + ".sheet.svg")
+            alt.write_text(doc, encoding="utf-8")
+            print(f"轉 PNG 失敗，請用瀏覽器開 {alt}")
             return
         shutil.move(str(pngs[0]), out)
     print(out)
+
+
+def icons(prefixes, out):
+    """看產品 icon 用：把型號開頭符合的 icon（斜角＋正面）拼成對照圖，一張最多 12 個型號；
+    並找出 icon 檔案完全相同的型號（畫成同一個樣子就好）。"""
+    import hashlib
+    d = ROOT / "product-icons"
+    models = sorted({p.name.rsplit("_", 1)[0] for p in d.glob("*_iso.png")
+                     if any(p.name.startswith(x) for x in prefixes)})
+    if not models:
+        sys.exit("找不到符合的型號")
+    groups = {}
+    for m in models:
+        h = hashlib.sha1(b"".join((d / f"{m}_{v}.png").read_bytes() for v in ("iso", "front") if (d / f"{m}_{v}.png").is_file())).hexdigest()
+        groups.setdefault(h, []).append(m)
+    same = [g for g in groups.values() if len(g) > 1]
+    print("icon 完全相同的型號：" + ("；".join("、".join(g) for g in same) if same else "沒有"))
+    out = Path(out)
+    for i in range(0, len(models), 12):
+        part = models[i:i + 12]
+        W = 1200; cw = 300; ch = 300
+        cells = [f'<rect width="{W}" height="{W}" fill="#ffffff"/>']
+        for k, m in enumerate(part):
+            x, y = (k % 4) * cw, (k // 4) * ch
+            for j, v in enumerate(("iso", "front")):
+                src = icon(m, v)
+                if src:
+                    cells.append(f'<image x="{x + 10 + j * 140}" y="{y + 20}" width="135" height="220" href="{src}" preserveAspectRatio="xMidYMid meet"/>')
+            cells.append(f'<text x="{x + 12}" y="{y + 270}" font-size="18" font-family="sans-serif" fill="#2c3345">{m}</text>')
+        doc = f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{W}" viewBox="0 0 {W} {W}">{"".join(cells)}</svg>'
+        o = out if i == 0 else out.with_name(f"{out.stem}-{i // 12 + 1}{out.suffix}")
+        to_png(doc, W, o)
 
 
 def page(models, d, out):
@@ -103,8 +146,8 @@ def page(models, d, out):
         svg = line(d, m)
         if not svg:
             continue
-        src = icon(m, "iso")
-        cards.append(f'<figure><div class=row><span class=ic>{f"<img src={src!r} alt=>" if src else ""}</span><span class=ln>{svg}</span></div><figcaption>{html.escape(m.upper())}</figcaption></figure>')
+        ims = "".join(f'<span class=ic><img src="{s}" alt=""></span>' for s in (icon(m, "iso"), icon(m, "front")) if s)
+        cards.append(f'<figure><div class=row>{ims}<span class=ln>{svg}</span></div><figcaption>{html.escape(m.upper())}</figcaption></figure>')
     btns = "".join(f'<button data-p="{k}"{" aria-pressed=true" if k == "default" else ""}>{html.escape(v["name"])}</button>' for k, v in PAL.items())
     css_pal = "".join(
         f'body[data-p="{k}"] .ln{{background:{v["bg"]};--ill-line:{v["line"]};--ill-top:{v["top"]};--ill-fill:{v["fill"]};--ill-detail:{v["detail"]};--ill-led:{v["led"]}}}'
@@ -115,9 +158,9 @@ def page(models, d, out):
 body{{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,"Noto Sans TC",system-ui,sans-serif;padding:24px 16px}}
 h1{{font-size:20px;margin:0 0 12px}} .bar{{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}}
 button{{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer}} button[aria-pressed=true]{{border-color:#1f6feb;color:#1f6feb}}
-.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}}
+.grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}}
 figure{{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px}} figcaption{{margin-top:6px;font-weight:600;font-size:13px}}
-.row{{display:flex;gap:8px}} .row span{{flex:1;display:grid;place-items:center;border-radius:8px;height:110px}} .ic{{background:#fbfbfc}} .ic img{{max-width:88px;max-height:88px}} .ln svg{{width:96px;height:96px}}
+.row{{display:flex;gap:8px}} .row span{{flex:1;display:grid;place-items:center;border-radius:8px;height:110px}} .ic{{background:#fbfbfc}} .ic img{{max-width:80px;max-height:88px}} .ln svg{{width:96px;height:96px}}
 {css_pal}</style>
 <body data-p=default><h1>線稿預覽（{len(cards)} 張）</h1><div class=bar>{btns}</div><div class=grid>{"".join(cards)}</div>
 <script>document.querySelectorAll('button[data-p]').forEach(b=>b.onclick=()=>{{document.body.dataset.p=b.dataset.p;document.querySelectorAll('button[data-p]').forEach(x=>x.setAttribute('aria-pressed',x===b))}})</script></body></html>"""
@@ -127,14 +170,18 @@ figure{{margin:0;background:var(--card);border:1px solid var(--line);border-radi
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("mode", choices=["sheet", "page"])
+    ap.add_argument("mode", choices=["sheet", "page", "icons"])
     ap.add_argument("models", nargs="*")
     ap.add_argument("--out", required=True)
     ap.add_argument("--dir", default=str(ROOT / "line-art"))
     a = ap.parse_args()
     models = [m.lower().removesuffix(".svg") for m in a.models]
     d = Path(a.dir)
-    if a.mode == "sheet":
+    if a.mode == "icons":
+        if not models:
+            sys.exit("icons 要給型號開頭，例如 ecw")
+        icons(models, a.out)
+    elif a.mode == "sheet":
         if not models:
             sys.exit("sheet 要給型號")
         sheet(models, d, a.out)
