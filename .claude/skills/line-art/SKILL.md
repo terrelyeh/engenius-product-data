@@ -33,7 +33,7 @@ description: 幫 EnGenius 產品畫「大線稿」SVG（每個型號一張，96�
 python3 .claude/skills/line-art/scripts/preview.py icons ecw --out /tmp/line-art-work/icons.png
 ```
 
-它把型號開頭符合的 icon（斜角＋正面）拼成對照圖（一張 12 個型號，多的拆成 `icons-2.png`…），用 Read 打開看；終端機會列出 **icon 檔案完全相同的型號**。icon 一樣的型號直接歸成一組、畫成一樣（我們只能照 icon 畫，icon 沒有差別就畫不出差別），在交付說明裡列出來。要看細節再 Read 單張的 `product-icons/<型號>_iso.png`、`_front.png`；`product-photos/<類別>/<型號>_*.png` 有的話也看，那是實拍照。
+它把型號開頭符合的 icon（斜角＋正面）拼成對照圖（一張 12 個型號，多的拆成 `icons-2.png`…；細長的設備加 `--per 4` 放大），用 Read 打開看；終端機會列出 **icon 檔案完全相同的型號**。icon 一樣的型號直接歸成一組、畫成一樣（我們只能照 icon 畫，icon 沒有差別就畫不出差別），在交付說明裡列出來。要看細節再 Read 單張的 `product-icons/<型號>_iso.png`、`_front.png`；`product-photos/<類別>/<型號>_*.png` 有的話也看，那是實拍照。
 
 - **正面圖和斜角圖不一致時**：正面的長寬比、圓角、正面上的東西以正面圖為準；只有從側面或斜角才看得到的東西（厚度、側邊的埠、底部的燈）以斜角圖為準。不一致的地方寫進交付說明。
 
@@ -52,6 +52,7 @@ python3 .claude/skills/line-art/scripts/check_svg.py /tmp/line-art-work
 python3 .claude/skills/line-art/scripts/preview.py sheet <型號>... --dir /tmp/line-art-work --out /tmp/line-art-work/sheet.png
 ```
 
+- 型號清單裡可以加 repo 已經有的同類線稿（例如 `ecw220`）：`--dir` 找不到就讀 `line-art/`，新舊並排才看得出風格有沒有一致。
 - `check_svg.py`：檢查畫布、線寬、顏色變數、不該出現的元素。有 ✗ 一定要修；有 ! 看情況。
 - `preview.py sheet`：產生對照圖（每張 4 個型號，多的會拆成 `sheet-2.png`…），左邊是產品 icon、右邊是線稿的淺色、深色和 48 px。**用 Read 打開 PNG 真的看一次**，問自己：
   - 外型、長寬比跟產品 icon 對得上嗎？
