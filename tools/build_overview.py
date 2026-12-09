@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # (來源, 輸出, 原圖畫布, 總覽裡的顯示寬, 格寬, 依產品線裁切, 標題後綴)
 SETS = [
     (ROOT / "line-art", ROOT / "line-art/overview", 96, 96, 120,
-     {"switch": (28, 40), "gateway": (28, 40)}, ""),
+     {"switch": (28, 40), "gateway": (28, 40), "extender": (28, 40)}, ""),
     (ROOT / "line-art-iso/large", ROOT / "line-art-iso/overview", 240, 120, 140, {}, "・等角斜視"),
 ]
 
@@ -25,6 +25,7 @@ LINES = [
     ("esg", "gateway", "Gateway"),
     ("ecc", "camera", "攝影機"),
     ("evs", "nvs", "NVS"),
+    ("ext", "extender", "PoE 延伸器"),
     ("eoc", "bridge", "戶外橋接"),
     ("enh", "bridge", "戶外橋接"),
     ("ens", "bridge", "戶外橋接"),

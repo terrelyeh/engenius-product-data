@@ -1,5 +1,6 @@
 # 更新紀錄
 
+- 2026-12-09：加 PoE 延伸器 EXT 線稿 3 款（EXT1105P、1106、1109P），正面與等角斜視都有，加 `extender` 總覽圖。ENH500-AX、ENStation6、ECP106-int／212-int 已 EOL、EPC 是軟體，不畫。
 - 2026-12-09：加戶外橋接 EOC 線稿 5 款（EOC600、610、655、655-C18、655-C23），正面與等角斜視都有，加 `bridge` 總覽圖；`iso.py` 加直立柱、帶接頭的機身與格柵線三個畫法。
 - 2026-12-09：加等角斜視線稿 `line-art-iso/`：50 款（AP、交換器、Gateway、攝影機、NVS），大圖 240／小圖 96，`export/` 有淺色、深色兩套顏色寫死的檔；描述檔由 `iso.py` 換算，畫法在 skill 的 `references/iso.md`；總覽圖也涵蓋 iso。
 - 2026-12-09：加 NVS 線稿 2 款（EVS1002D、EVS1004D，照去背照片畫）與總覽圖；skill 補 NVS 的畫法。
