@@ -26,13 +26,14 @@ schema/
   cameras.schema.json 欄位定義
 product-icons/        官方產品 icon（來自公司 icon 簡報 V3.0）：<型號>_front.png 正面、<型號>_iso.png 斜角
 product-photos/       去背產品照，多角度，長邊最多 1600 px：<類別>/<型號>_<角度>.png
-line-art/             產品線稿，每個型號一張（製作中）
+line-art/             大線稿，每個型號一張：<型號>.svg（畫法與用法見 line-art/README.md）
 logo/
   engenius/           公司 Logo：SVG＋PNG，black 用在淺底、white 用在深底
   engenius-cloud/     EnGenius Cloud Logo：只有 PNG
 icons/
   icons.js            共用圖示原始碼（客製樣板用，v1.2）
   small/              24×24 小圖示 SVG，顏色跟著文字色（currentColor）
+                      camera-dome／bullet／fisheye／generic：攝影機類型小圖（小尺寸按類型，不按型號）
   illustrations/      96×96 設備示意圖 SVG（不是產品照，用的時候標「示意圖」）
 tools/check.py        檢查規格檔與圖檔
 ```
