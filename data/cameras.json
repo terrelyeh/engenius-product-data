@@ -61,7 +61,7 @@
           "product-photos/camera/ecc100_angle.png",
           "product-photos/camera/ecc100_ceiling.png"
         ],
-        "line": null
+        "line": "line-art/ecc100.svg"
       }
     },
     {
@@ -116,7 +116,7 @@
           "product-photos/camera/ecc100_angle.png",
           "product-photos/camera/ecc100_ceiling.png"
         ],
-        "line": null
+        "line": "line-art/ecc100.svg"
       }
     },
     {
@@ -171,7 +171,7 @@
           "product-photos/camera/ecc120_angle-alt.png",
           "product-photos/camera/ecc120_side.png"
         ],
-        "line": null
+        "line": "line-art/ecc120.svg"
       }
     },
     {
@@ -226,7 +226,7 @@
           "product-photos/camera/ecc120_angle-alt.png",
           "product-photos/camera/ecc120_side.png"
         ],
-        "line": null
+        "line": "line-art/ecc120.svg"
       }
     },
     {
@@ -291,7 +291,7 @@
         "photos": [
           "product-photos/camera/ecc500_angle.png"
         ],
-        "line": null
+        "line": "line-art/ecc500.svg"
       }
     },
     {
@@ -356,7 +356,7 @@
         "photos": [
           "product-photos/camera/ecc500_angle.png"
         ],
-        "line": null
+        "line": "line-art/ecc500.svg"
       }
     }
   ]
