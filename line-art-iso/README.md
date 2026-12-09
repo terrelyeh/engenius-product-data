@@ -13,13 +13,14 @@
 
 - **兩種尺寸**：大圖 240×240，細節完整（RJ45 開口、SFP、指示燈、按鈕）；小圖 96×96，細節精簡（埠變實心塊、燈留一兩顆），縮小也看得清楚。
 - **兩種顏色**：淺色、深色。`export/` 裡的顏色是寫死的，任何軟體都能直接用；配色來自 `.claude/skills/line-art/scripts/palettes.json` 的 `default` 和 `dark`。
-- **目前有**：AP 19 款、交換器 22 款、Gateway 4 款、攝影機 3 款（ECC100、ECC500 半球，ECC120 槍型）、NVS 2 款。
+- **目前有**：AP 19 款、交換器 22 款、Gateway 4 款、攝影機 3 款（ECC100、ECC500 半球，ECC120 槍型）、NVS 2 款、戶外橋接 5 款（EOC600、610、655、655-C18、655-C23）。
 
 ![AP](overview/ap.svg)
 ![交換器](overview/switch.svg)
 ![Gateway](overview/gateway.svg)
 ![攝影機](overview/camera.svg)
 ![NVS](overview/nvs.svg)
+![戶外橋接](overview/bridge.svg)
 
 ## 怎麼畫、怎麼改
 
@@ -34,8 +35,8 @@ python3 tools/check.py                                 # 任何一步沒跑都�
 
 ## 畫成一樣的型號
 
-跟正面線稿一樣，產品 icon 分不出差別的畫成同一張：ECW220／220S／230／230S／336、ECW212L／516L、ECW526／536、ECW201L-AC／201L-POE、ECS2512／5512、ECS2512FP／5512FP、ECS1528P／1528FP、ECS1552P／1552FP／2552FP、ESG510／610。
+跟正面線稿一樣，產品 icon 分不出差別的畫成同一張：ECW220／220S／230／230S／336、ECW212L／516L、ECW526／536、ECW201L-AC／201L-POE、ECS2512／5512、ECS2512FP／5512FP、ECS1528P／1528FP、ECS1552P／1552FP／2552FP、ESG510／610、EOC655／655-C18。
 
 ## 估出來的地方
 
-產品 icon 是透視圖，量不準深度。以下是估的，之後有實機尺寸可以改描述檔裡的數字：機架型交換器的厚度（照正面圖算成 1U，比 icon 扁）、ECS6824F／8830F／8854F 的深度、戶外 AP 與 ECW201L 的厚度、NVS 的深度。
+產品 icon 是透視圖，量不準深度。以下是估的，之後有實機尺寸可以改描述檔裡的數字：機架型交換器的厚度（照正面圖算成 1U，比 icon 扁）、ECS6824F／8830F／8854F 的深度、戶外 AP 與 ECW201L 的厚度、NVS 的深度、EOC 各款的厚度。

@@ -118,7 +118,8 @@ iso 不需要新的顏色角色，用原本五個：
 | Gateway | 扁盒；ESG320 ≈ 1 : 0.66 : 0.17 | Console（卡榫缺口朝下）、USB 直立、SFP、LAN 埠在 `--ill-top` 的埠槽裡、左邊一排燈和 Reset |
 | NVS | 直立的箱子；EVS1004D 寬：深：高 ≈ 1 : 0.75 : 0.84（深度是估的，取正面比左側面大） | 左邊一排燈、兩個圓鍵、USB；右邊 `--ill-top` 的硬碟槽，托盤照實數。不畫腳墊 |
 | 半球攝影機 | 吸頂，從斜下方看（把等角座標上下翻轉）：上方是外殼（剪影是頂座圓的前半弧），往下是下緣環面（`--ill-top`）、透明罩（球的下半圓＋底圓上半）。ECC100 外殼高約頂座半徑 0.62、罩半徑 0.72 | 鏡頭朝觀看者：外圈（`--ill-detail`、填 `--ill-top`）＋鏡頭（`--ill-line`）＋實心中心點，**不加其他線**；外殼右上放雲標誌 |
-| 槍型攝影機、戶外 AP、橋接 | 還沒畫樣張 | 先畫一張給使用者看再定規則 |
+| 橋接（EOC） | 直立長柱 EOC600 用 `d.column`（寬：深：高 ≈ 1 : 0.49 : 3.1、前兩角圓角 0.22）；圓盤 EOC610 用 `d.shell(r=0.5, base=…)`，底座要夠厚（約 0.34）才會從盤的左上方露出來；圓角方形機身 EOC655 用 `d.housing`（前框＋略內縮的後殼，各厚約 0.12，底部接頭用 `.block()`）；外接天線板 EOC655-C23 用 `d.shell`（厚約 0.06） | 只有字樣短線、不畫雲。散熱格柵用 `f.vlines` 畫幾條代表（大圖上下各約 10 條、小圖約 6 條）；中間橫帶 `rect(…, "pad")`，字樣短線放在橫帶裡；前框內緣 `rect(…, "panel")` 只畫在大圖。天線板中間的大圓用 `circle(…, "panel")` |
+| 槍型攝影機、戶外 AP | 還沒畫樣張 | 先畫一張給使用者看再定規則 |
 
 產品 icon 上只有字樣、沒有雲的（交換器、Gateway、NVS），照 `style.md` 用一條短線表示字樣，不畫雲、不畫 G。
 
@@ -141,6 +142,8 @@ iso 不需要新的顏色角色，用原本五個：
 | `d.shell(w, h, depth, r, bulge=0, base=None)` | 枕形、圓形、背後有底座的吸頂 AP | 用法同 `plate`；`bulge>0` 四邊微鼓、`r=0.5` 圓形、`base=(內縮, 厚度)` 背後底座（例 `ecw130`、`ecw120`） |
 | `d.slab(w, depth, h, r)` | 平放的圓角扁盒（桌上型 AP） | `.top(px_w, px_top, px_left)` 畫頂面、`.front(...)` 畫靠觀看者的端面；頂面是主面，填 `--ill-fill`（例 `ecw215`） |
 | `d.rack(w, depth, h, ear=0.045)` | 機架型交換器 | 同 `box`，左右多一片 `--ill-top` 耳朵，大圖有螺絲孔（例 `ecs1528p`） |
+| `d.column(w, depth, h, r)` | 直立長柱、前兩條直立稜線是圓角（橋接 EOC600） | 左側平面填 `--ill-top`，圓角＋正面連成一片填 `--ill-fill`，交界一條 1.1 直線；`.front(px_w)` 畫正面（例 `eoc600`） |
+| `d.housing(w, h, depth, r, base=None, top=0, bottom=0)` | 前框＋後殼、底下有接頭的直立板（橋接 EOC655） | 同 `shell`，多了 `top`、`bottom` 一起算進縮放置中，可用 `.block()`、`.antenna()`（例 `eoc655`） |
 | `d.bullet(**kw)` | 槍型攝影機 | 壁座→支臂→機身→前遮罩；`.front(px_w)` 取鏡頭面畫筆、`.side_dash()`、`.side_dot()` 畫側面字樣與燈（例 `ecc120`） |
 
 `box`、`plate` 可加 `top=`、`bottom=`：機身上下多出來的高度（天線、接頭），一起算進縮放置中。戶外 AP 用 `body.antenna(fx, fd, length, up=True)` 畫天線（`fx`、`fd` 是寬度、厚度上 0–1 的位置，`length` 以機身高為 1）、`body.block(...)` 畫防水接頭；4 款戶外 AP 共用 `src/_outdoor.py`（`_` 開頭的檔不會被當成型號）。
@@ -165,6 +168,7 @@ iso 不需要新的顏色角色，用原本五個：
 | `f.line(x0, y0, x1, y1, w=0.8)` | 細線（鉸鏈、把手） |
 | `f.hbar(x0, x1, y, on=True)` | AP 上緣的長橫條燈 |
 | `f.port_rows(xs, rows, w, group="slot")` | 多列埠共用一個埠槽；`rows` 是 `[(y0, y1, down), …]`，`down=True` 那列缺口朝下（例 `esg620`） |
+| `f.vlines(xs, y0, y1, w=0.8)` | 幾條直的細線（散熱格柵用幾條代表，不每條畫）；相鄰兩條不夠留縫會丟錯（例 `eoc655`） |
 | `f.grid(x0, y0, x1, y1, cols, rows=1, bar=None, small=None)` | 兩列的密集埠畫成一整格：外框＋直分隔線，`bar=(y0, y1)` 中間燈條；小圖改成 `small` 格實心塊（例 `ecs1552p`）。會檢查留縫 |
 
 框裡的開口（Console、SFP、USB）會自動縮到留得出縫，放不下就只畫框。
@@ -208,7 +212,7 @@ python3 .claude/skills/line-art/scripts/iso.py line-art-iso/src/esg320.py --out 
 
 ### iso.py 還沒有 helper 的東西
 
-橋接設備的碟形天線與抱桿支架。第一次遇到時先在 iso.py 加 helper（外型類別掛在 `Drawing` 底下、正面元件掛在 `Face` 底下，放在「執行描述檔」那段之前），畫一張給使用者看過，再把規則補進這份文件。
+抱桿支架、抱桿夾（EOC 批還沒遇到）。碟形天線：EOC610 這種圓盤用 `d.shell(r=0.5, base=…)` 就畫得出來。第一次遇到時先在 iso.py 加 helper（外型類別掛在 `Drawing` 底下、正面元件掛在 `Face` 底下，放在「執行描述檔」那段之前），畫一張給使用者看過，再把規則補進這份文件。
 
 ### 同款畫成一樣
 

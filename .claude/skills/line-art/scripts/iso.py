@@ -798,6 +798,75 @@ def _grid(self, x0, y0, x1, y1, cols, rows=1, bar=None, small=None, r=0):
 Face.grid = _grid
 
 
+# ---------------- 橋接 EOC 批新增（2026-12）：圓角直立柱、帶接頭的直立板、散熱格柵 ----------------
+class Column:
+    """直立的柱子，橫切面是前兩角圓角的長方形（EOC600 那種：正面兩條直立稜線是圓的，頂面前緣是圓弧）。
+    左側平面填 --ill-top、頂面填 --ill-top；圓角＋正面＋右前圓角看得到的部分連成一片填 --ill-fill，
+    左側平面與圓角的交界畫一條 1.1 的直線。正面（d=0）用 .front() 畫。"""
+
+    def __init__(self, d, w, depth, h, r, fit, dy, n_arc=10):
+        n = d.n
+        xs, ys = (w + depth) * C, (w + depth) * S + h
+        s = min(fit * n / xs, fit * n / ys)
+        self.d, self.s = d, s
+        self.W, self.D, self.H, self.R = w * s, depth * s, h * s, r * s
+        self.ox = (n - xs * s) / 2 + self.D * C
+        self.oy = n / 2 + ys * s / 2 + dy
+        W, D, H, R = self.W, self.D, self.H, self.R
+        arc = lambda cx, cd, a0, a1: [(cx + R * math.cos(math.radians(a0 + (a1 - a0) * i / n_arc)),
+                                       cd + R * math.sin(math.radians(a0 + (a1 - a0) * i / n_arc))) for i in range(n_arc + 1)]
+        left = arc(R, R, 180, 270)                       # (0,R) → (R,0)
+        right = arc(W - R, R, 270, 360)                  # (W-R,0) → (W,R)
+        plan = [(0, D)] + left + right + [(W, D)]
+        vis = left + arc(W - R, R, 270, 315)             # 看得到的直立面：左前圓角＋正面＋右前圓角到 45° 切點
+        P = lambda x, dd, z: _iso_P(self, x, dd, z)
+        top = [P(x, dd, H) for x, dd in plan]
+        hull = _hull(top + [P(x, dd, 0) for x, dd in plan])
+        poly = lambda ps: "M" + "L".join(pt(p) for p in ps) + "Z"
+        face = [P(x, dd, H) for x, dd in vis] + [P(x, dd, 0) for x, dd in reversed(vis)]
+        d.add(el("path", d=poly(hull), fill=TOP, stroke="none"))
+        d.add(el("path", d=poly(face), fill=FILL, stroke="none"))
+        d.add(el("path", d=poly(top) + f"M{pt(P(0, R, H))}L{pt(P(0, R, 0))}", stroke_width=num(EDGE)))
+        d.add(el("path", d=poly(hull)))
+
+    def front(self, px_w, px_top=0, px_left=0):
+        """正面（d=0）的畫筆：px_w 對應整個機身寬（兩側圓角那段會往後彎，東西放中間）。"""
+        T = lambda q: _iso_P(self, q[0], 0, self.H - q[1])
+        return Face(self.d, T, self.W / px_w, px_left, px_top)
+
+
+def _drawing_column(self, w, depth, h, r, fit=0.9, dy=0):
+    """圓角直立柱（EOC600）：寬 w、深 depth、高 h、前兩角圓角 r（比例，r ≤ min(w, depth)/2）。"""
+    return Column(self, w, depth, h, r, fit, dy)
+
+
+def _drawing_housing(self, w, h, depth, r, bulge=0, base=None, fit=0.9, dy=-1, top=0, bottom=0):
+    """d.shell 加上 top、bottom（機身上下多出來的高度，例如底部防水接頭），縮放置中時一起算進去；
+    回傳的板子可以用 .block()、.antenna()（跟 plate 一樣）。EOC655 這種前框＋後殼、底下有接頭的機身用這個。"""
+    n = self.n
+    tot = depth + (base[1] if base else 0)
+    xs, ys = (w + tot) * C, (w + tot) * S + h
+    s = min(fit * n / xs, fit * n / (ys + top + bottom))
+    sh = Shell(self, w, h, depth, r, bulge, base, s * max(xs, ys) / n, dy + (top - bottom) * s / 2)
+    sh.block = iso_block.__get__(sh)
+    sh.antenna = antenna.__get__(sh)
+    return sh
+
+
+def _face_vlines(self, xs, y0, y1, w=FINE):
+    """幾條直的細線（散熱格柵用幾條代表，不必每條都畫）。xs：每條線的 x（像素）。相鄰兩條不夠留縫會丟錯。"""
+    for a, b in zip(xs, xs[1:]):
+        gap = (b - a) * self.k * C          # 正面往右上斜 30°，直線之間的垂直距離要乘 cos30
+        if gap < need(w, w) - 1e-6:
+            raise ValueError(f"格柵線 {a}→{b} 的間距 {gap:.2f} 小於 {need(w, w):.2f}：少畫幾條")
+    self.d.add(el("path", d="".join(f"M{pt(self.S(x, y0))}L{pt(self.S(x, y1))}" for x in xs), stroke=DET, stroke_width=num(w)))
+
+
+Drawing.column = _drawing_column
+Drawing.housing = _drawing_housing
+Face.vlines = _face_vlines
+
+
 # ---------------- 執行描述檔 ----------------
 def render(desc: Path):
     sys.dont_write_bytecode = True   # 不在 line-art-iso/src/ 留 __pycache__
