@@ -10,6 +10,7 @@
 
   python3 preview.py icons <型號開頭>... --out icons.png
       挑範圍、列特徵前用：把產品 icon（斜角＋正面）拼成對照圖，並列出 icon 完全相同的型號。
+      --per 4 一張只放 4 個、每個放大（細長的戶外設備看得比較清楚）。
 
 <型號> 用小寫檔名（例如 ecw536）。--dir 指線稿所在資料夾（預設 repo 的 line-art/，試畫時可以指到暫存資料夾）。
 """
@@ -28,8 +29,11 @@ def icon(model, view):
 
 
 def line(d, model):
-    p = d / f"{model}.svg"
-    return p.read_text(encoding="utf-8") if p.is_file() else ""
+    """先找 --dir，沒有再找 repo 的 line-art/（方便新畫的跟既有的並排比）。"""
+    for p in (d / f"{model}.svg", ROOT / "line-art" / f"{model}.svg"):
+        if p.is_file():
+            return p.read_text(encoding="utf-8")
+    return ""
 
 
 def inner(svg):
@@ -106,7 +110,7 @@ def to_png(doc, size, out):
     print(out)
 
 
-def icons(prefixes, out):
+def icons(prefixes, out, per=12):
     """看產品 icon 用：把型號開頭符合的 icon（斜角＋正面）拼成對照圖，一張最多 12 個型號；
     並找出 icon 檔案完全相同的型號（畫成同一個樣子就好）。"""
     import hashlib
@@ -122,19 +126,21 @@ def icons(prefixes, out):
     same = [g for g in groups.values() if len(g) > 1]
     print("icon 完全相同的型號：" + ("；".join("、".join(g) for g in same) if same else "沒有"))
     out = Path(out)
-    for i in range(0, len(models), 12):
-        part = models[i:i + 12]
-        W = 1200; cw = 300; ch = 300
+    cols = 4 if per > 4 else 2
+    for i in range(0, len(models), per):
+        part = models[i:i + per]
+        W = 1200; cw = ch = W // cols
         cells = [f'<rect width="{W}" height="{W}" fill="#ffffff"/>']
         for k, m in enumerate(part):
-            x, y = (k % 4) * cw, (k // 4) * ch
+            x, y = (k % cols) * cw, (k // cols) * ch
+            iw, ih = cw // 2 - 15, ch - 80
             for j, v in enumerate(("iso", "front")):
                 src = icon(m, v)
                 if src:
-                    cells.append(f'<image x="{x + 10 + j * 140}" y="{y + 20}" width="135" height="220" href="{src}" preserveAspectRatio="xMidYMid meet"/>')
-            cells.append(f'<text x="{x + 12}" y="{y + 270}" font-size="18" font-family="sans-serif" fill="#2c3345">{m}</text>')
+                    cells.append(f'<image x="{x + 10 + j * (iw + 5)}" y="{y + 20}" width="{iw}" height="{ih}" href="{src}" preserveAspectRatio="xMidYMid meet"/>')
+            cells.append(f'<text x="{x + 12}" y="{y + ch - 30}" font-size="18" font-family="sans-serif" fill="#2c3345">{m}</text>')
         doc = f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{W}" viewBox="0 0 {W} {W}">{"".join(cells)}</svg>'
-        o = out if i == 0 else out.with_name(f"{out.stem}-{i // 12 + 1}{out.suffix}")
+        o = out if i == 0 else out.with_name(f"{out.stem}-{i // per + 1}{out.suffix}")
         to_png(doc, W, o)
 
 
@@ -174,13 +180,14 @@ def main():
     ap.add_argument("models", nargs="*")
     ap.add_argument("--out", required=True)
     ap.add_argument("--dir", default=str(ROOT / "line-art"))
+    ap.add_argument("--per", type=int, default=12, help="icons 模式一張放幾個型號；細長的設備用 4 看得比較清楚")
     a = ap.parse_args()
     models = [m.lower().removesuffix(".svg") for m in a.models]
     d = Path(a.dir)
     if a.mode == "icons":
         if not models:
             sys.exit("icons 要給型號開頭，例如 ecw")
-        icons(models, a.out)
+        icons(models, a.out, max(1, a.per))
     elif a.mode == "sheet":
         if not models:
             sys.exit("sheet 要給型號")
