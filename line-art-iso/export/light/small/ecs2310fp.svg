@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" fill="none" stroke="#4a5568" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<!-- 由 tools/build_iso_exports.py 從 line-art-iso/small/ecs2310fp.svg 產生（light），不要手改 -->
+<path d="M32.4 68.1L91.2 34.2L63.6 18.2L4.8 52.2Z" fill="#efe9dc" stroke="none"/>
+<path d="M32.4 77.8L32.4 68.1L4.8 52.2L4.8 61.8Z" fill="#efe9dc" stroke="none"/>
+<path d="M32.4 77.8L91.2 43.8L91.2 34.2L32.4 68.1Z" fill="#ffffff" stroke="none"/>
+<path d="M4.8 52.2L32.4 68.1L91.2 34.2M32.4 68.1L32.4 77.8" stroke-width="1.1"/>
+<path d="M32.4 77.8L91.2 43.8L91.2 34.2L63.6 18.2L4.8 52.2L4.8 61.8Z"/>
+<path d="M34.1 69.2L38.4 66.7" stroke="#8a94a3" stroke-width="1.1"/>
+<circle cx="35" cy="71.6" r="0.6" fill="#0277BD" stroke="none"/>
+<circle cx="35" cy="73.6" r="0.6" fill="#8a94a3" stroke="none"/>
+<path d="M51.2 61.2L62.8 54.5L62.8 58.1L51.2 64.8Z" fill="#efe9dc" stroke="none"/>
+<path d="M63.9 53.9L75.3 47.3L75.3 50.9L63.9 57.5Z" fill="#efe9dc" stroke="none"/>
+<path d="M51.6 61.5L53.1 60.6L53.1 63.2L51.6 64.1Z" fill="#8a94a3" stroke="none"/>
+<path d="M54.8 59.7L56.3 58.8L56.3 61.4L54.8 62.3Z" fill="#8a94a3" stroke="none"/>
+<path d="M57.8 57.9L59.3 57L59.3 59.6L57.8 60.5Z" fill="#8a94a3" stroke="none"/>
+<path d="M60.9 56.1L62.4 55.3L62.4 57.9L60.9 58.7Z" fill="#8a94a3" stroke="none"/>
+<path d="M64.3 54.2L65.8 53.3L65.8 55.9L64.3 56.8Z" fill="#8a94a3" stroke="none"/>
+<path d="M67.4 52.4L68.9 51.5L68.9 54.1L67.4 55Z" fill="#8a94a3" stroke="none"/>
+<path d="M70.4 50.6L71.9 49.8L71.9 52.4L70.4 53.3Z" fill="#8a94a3" stroke="none"/>
+<path d="M73.4 48.9L74.9 48L74.9 50.6L73.4 51.5Z" fill="#8a94a3" stroke="none"/>
+<path d="M78.4 46.7L82.4 44.4L82.4 46.5L78.4 48.8Z" fill="#8a94a3" stroke="none"/>
+<path d="M84.5 43.2L88.5 40.8L88.5 42.9L84.5 45.2Z" fill="#8a94a3" stroke="none"/>
+</svg>

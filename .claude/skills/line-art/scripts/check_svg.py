@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""檢查大線稿 SVG 是否照畫法：用法 python3 check_svg.py <檔案或資料夾>...（不給就檢查 line-art/）
+"""檢查大線稿 SVG 是否照畫法：用法 python3 check_svg.py <檔案或資料夾>...（不給就檢查 line-art/ 和 line-art-iso/ 的 large、small）
+iso 大圖（放在名為 large 的資料夾）畫布是 240×240，其他都是 96×96。
 只用標準函式庫。有錯回傳 1。"""
 import re, sys
 from pathlib import Path
@@ -12,34 +13,41 @@ ALLOWED = {"svg", "path", "rect", "circle", "ellipse", "line", "polyline", "poly
 COLOR_ATTRS = ("fill", "stroke")
 
 
+def canvas(p: Path):
+    """iso 大圖（放在名為 large 的資料夾：line-art-iso/large/，或試畫時 iso.py --out 的 <暫存>/large/）是 240，其他 96。"""
+    return 240 if p.resolve().parent.name == "large" else 96
+
+
 def check(p: Path):
     errs, warns = [], []
     txt = p.read_text(encoding="utf-8")
+    n = canvas(p)
+    limit = 9000 if n == 240 else 6000
     if p.name != p.name.lower() or not re.fullmatch(r"[a-z0-9][a-z0-9-]*\.svg", p.name):
         errs.append("檔名要是小寫型號：<型號>.svg")
-    if len(txt.encode()) > 6000:
-        warns.append(f"檔案 {len(txt.encode())} bytes，超過 6 KB：細節可能畫太多")
+    if len(txt.encode()) > limit:
+        warns.append(f"檔案 {len(txt.encode())} bytes，超過 {limit // 1000} KB：細節可能畫太多")
     try:
         root = ET.fromstring(txt)
     except ET.ParseError as e:
         return [f"不是合法的 SVG：{e}"], warns
-    if root.get("viewBox") != "0 0 96 96":
-        errs.append("viewBox 要是 0 0 96 96")
-    if root.get("width") != "96" or root.get("height") != "96":
-        errs.append('width、height 要是 96')
+    if root.get("viewBox") != f"0 0 {n} {n}":
+        errs.append(f"viewBox 要是 0 0 {n} {n}")
+    if root.get("width") != str(n) or root.get("height") != str(n):
+        errs.append(f"width、height 要是 {n}")
     if root.get("stroke-width") != "1.6":
         errs.append("根節點 stroke-width 要是 1.6")
     if root.get("stroke-linecap") != "round" or root.get("stroke-linejoin") != "round":
         errs.append("根節點要有 stroke-linecap、stroke-linejoin = round")
     if root.get("fill") != "none":
         errs.append('根節點 fill 要是 none（填色寫在各個形狀上）')
-    n = 0
+    count = 0
     for el in root.iter():
         tag = el.tag.replace(NS, "")
         if tag not in ALLOWED:
             errs.append(f"不用 <{tag}>（文字、圖片、漸層、濾鏡都不畫）")
         if tag != "svg":
-            n += 1
+            count += 1
         for a in COLOR_ATTRS:
             v = el.get(a)
             if v and v not in ("none", "currentColor"):
@@ -55,8 +63,8 @@ def check(p: Path):
                 errs.append(f"stroke-width {sw} 不是數字")
         if el.get("style") or el.get("class") or el.get("transform", "").startswith("matrix"):
             warns.append(f"<{tag}> 用了 style／class／matrix：盡量直接寫屬性")
-    if n > 45:
-        warns.append(f"{n} 個形狀，偏多：大線稿通常 6–30 個")
+    if count > (60 if n == 240 else 45):
+        warns.append(f"{count} 個形狀，偏多：大線稿通常 6–30 個")
     out = []
     f = lambda el, k: float(el.get(k, 0) or 0)
     for el in root.iter():
@@ -75,15 +83,15 @@ def check(p: Path):
             box = (min(pts), min(pts), max(pts), max(pts)) if pts else None
         else:
             continue
-        if box and (box[0] < 0 or box[1] < 0 or box[2] > 96 or box[3] > 96):
+        if box and (box[0] < 0 or box[1] < 0 or box[2] > n or box[3] > n):
             out.append(tag)
     if out:
-        errs.append(f"有形狀超出 0–96 的畫布：{'、'.join(sorted(set(out)))}")
+        errs.append(f"有形狀超出 0–{n} 的畫布：{'、'.join(sorted(set(out)))}")
     return errs, warns
 
 
 def main():
-    args = [Path(a) for a in sys.argv[1:]] or [ROOT / "line-art"]
+    args = [Path(a) for a in sys.argv[1:]] or [d for d in (ROOT / "line-art", ROOT / "line-art-iso/large", ROOT / "line-art-iso/small") if d.is_dir()]
     files = []
     for a in args:
         files += sorted(x for x in a.glob("*.svg") if ".sheet" not in x.name) if a.is_dir() else [a]

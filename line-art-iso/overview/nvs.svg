@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 230" width="312" height="230" font-family="-apple-system, 'Segoe UI', 'Noto Sans TC', sans-serif">
+<!-- 由 tools/build_overview.py 產生，不要手改 -->
+<text x="16" y="38" font-size="18" font-weight="600" fill="var(--ill-line, #4a5568)">NVS・等角斜視・2 款</text>
+<svg x="26" y="56" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="120" height="120" fill="none" stroke="var(--ill-line, #4a5568)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M125.9 110.3L205.1 64.6L114.1 12L34.9 57.7Z" fill="var(--ill-top, #efe9dc)" stroke="none"/>
+<path d="M125.9 228L125.9 110.3L34.9 57.7L34.9 175.4Z" fill="var(--ill-top, #efe9dc)" stroke="none"/>
+<path d="M125.9 228L205.1 182.3L205.1 64.6L125.9 110.3Z" fill="var(--ill-fill, #ffffff)" stroke="none"/>
+<path d="M34.9 57.7L125.9 110.3L205.1 64.6M125.9 110.3L125.9 228" stroke-width="1.1"/>
+<path d="M125.9 228L205.1 182.3L205.1 64.6L114.1 12L34.9 57.7L34.9 175.4Z"/>
+<path d="M182.7 89L197.1 80.7" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<path d="M137.1 131.9L139.5 130.6" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.4"/>
+<path d="M137.1 139.6L139.5 138.2" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.4"/>
+<path d="M137.1 154.9L139.5 153.6" stroke="var(--ill-led, #0277BD)" stroke-width="1.4"/>
+<path d="M137.1 162.5L139.5 161.1" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.4"/>
+<path d="M138.4 169.2L138.4 169.2C140.6 167.9 142.3 168.9 142.3 171.4L142.3 171.4C142.3 173.9 140.6 177 138.4 178.3L138.4 178.3C136.2 179.5 134.5 178.5 134.5 176L134.5 176C134.5 173.5 136.2 170.4 138.4 169.2Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1" fill="var(--ill-fill, #ffffff)"/>
+<circle cx="138.4" cy="173.7" r="0.5" fill="var(--ill-detail, #8a94a3)" stroke="none"/>
+<path d="M138.4 181.8L138.4 181.8C140.6 180.6 142.3 181.6 142.3 184.1L142.3 184.1C142.3 186.6 140.6 189.6 138.4 190.9L138.4 190.9C136.2 192.2 134.5 191.1 134.5 188.6L134.5 188.6C134.5 186.1 136.2 183.1 138.4 181.8Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1" fill="var(--ill-fill, #ffffff)"/>
+<path d="M136 197.7L140.8 194.9C140.9 194.9 141 194.9 141 195.1L141 205.8C141 205.9 140.9 206.1 140.8 206.2L136 209C135.9 209 135.8 209 135.8 208.8L135.8 198.1C135.8 198 135.9 197.8 136 197.7Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1" fill="var(--ill-fill, #ffffff)"/>
+<path d="M137.6 198.9L139.2 198.1L139.2 205L137.6 205.8Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8" fill="var(--ill-top, #efe9dc)"/>
+<path d="M153 115.7L195.3 91.3C197 90.3 198.3 91.1 198.3 93L198.3 175C198.3 176.9 197 179.2 195.3 180.1L153 204.6C151.4 205.5 150.1 204.7 150.1 202.9L150.1 120.8C150.1 118.9 151.4 116.6 153 115.7Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1" fill="var(--ill-top, #efe9dc)"/>
+<path d="M156.9 117.4L172.5 108.4C172.9 108.2 173.2 108.3 173.2 108.7L173.2 188.6C173.2 189 172.9 189.6 172.5 189.8L156.9 198.8C156.5 199 156.2 198.8 156.2 198.4L156.2 118.5C156.2 118.1 156.5 117.6 156.9 117.4Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1" fill="var(--ill-fill, #ffffff)"/>
+<path d="M156.2 124.9L173.2 115.2" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M158.5 136.9L158.5 166.4" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M170.9 129.7L170.9 159.2" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M158.5 178.6L170.9 171.4L170.9 187.6L158.5 194.8Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8" fill="var(--ill-top, #efe9dc)"/>
+<path d="M177.1 105.7L192.7 96.7C193.1 96.5 193.4 96.7 193.4 97.1L193.4 177C193.4 177.4 193.1 177.9 192.7 178.1L177.1 187.1C176.7 187.3 176.4 187.2 176.4 186.7L176.4 106.9C176.4 106.4 176.7 105.9 177.1 105.7Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1" fill="var(--ill-fill, #ffffff)"/>
+<path d="M176.4 113.3L193.4 103.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M178.7 125.3L178.7 154.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M191.1 118.1L191.1 147.6" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M178.7 166.9L191.1 159.7L191.1 176L178.7 183.2Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8" fill="var(--ill-top, #efe9dc)"/>
+</svg>
+<text x="86" y="196" font-size="12" text-anchor="middle" fill="var(--ill-line, #4a5568)">EVS1002D</text>
+<svg x="166" y="56" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="120" height="120" fill="none" stroke="var(--ill-line, #4a5568)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M106.4 122.2L215.4 59.2L133.6 12L24.6 75Z" fill="var(--ill-top, #efe9dc)" stroke="none"/>
+<path d="M106.4 228L106.4 122.2L24.6 75L24.6 180.8Z" fill="var(--ill-top, #efe9dc)" stroke="none"/>
+<path d="M106.4 228L215.4 165L215.4 59.2L106.4 122.2Z" fill="var(--ill-fill, #ffffff)" stroke="none"/>
+<path d="M24.6 75L106.4 122.2L215.4 59.2M106.4 122.2L106.4 228" stroke-width="1.1"/>
+<path d="M106.4 228L215.4 165L215.4 59.2L133.6 12L24.6 75L24.6 180.8Z"/>
+<path d="M194.3 82.1L207.3 74.6" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<path d="M116.6 127.9L118.8 126.6" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.4"/>
+<path d="M116.6 135L118.8 133.7" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.4"/>
+<path d="M116.6 141.9L118.8 140.6" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.4"/>
+<path d="M116.6 148.8L118.8 147.6" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.4"/>
+<path d="M116.6 162.9L118.8 161.6" stroke="var(--ill-led, #0277BD)" stroke-width="1.4"/>
+<path d="M116.6 169.9L118.8 168.6" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.4"/>
+<path d="M117.6 176L117.6 176C119.6 174.9 121.2 175.8 121.2 178.1L121.2 178.1C121.2 180.3 119.6 183.1 117.6 184.2L117.6 184.2C115.7 185.3 114.1 184.4 114.1 182.1L114.1 182.1C114.1 179.9 115.7 177.1 117.6 176Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1" fill="var(--ill-fill, #ffffff)"/>
+<circle cx="117.6" cy="180.1" r="0.5" fill="var(--ill-detail, #8a94a3)" stroke="none"/>
+<path d="M117.6 187L117.6 187C119.6 185.9 121.2 186.8 121.2 189.1L121.2 189.1C121.2 191.3 119.6 194.1 117.6 195.2L117.6 195.2C115.7 196.3 114.1 195.4 114.1 193.2L114.1 193.2C114.1 190.9 115.7 188.2 117.6 187Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1" fill="var(--ill-fill, #ffffff)"/>
+<path d="M115.4 201.6L119.8 199.1C119.9 199 120 199.1 120 199.2L120 209.3C120 209.5 119.9 209.6 119.8 209.7L115.4 212.2C115.3 212.3 115.2 212.2 115.2 212.1L115.2 201.9C115.2 201.8 115.3 201.7 115.4 201.6Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1" fill="var(--ill-fill, #ffffff)"/>
+<path d="M117.1 202.8L118.1 202.2L118.1 208.5L117.1 209.1Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8" fill="var(--ill-top, #efe9dc)"/>
+<path d="M131 127.2L207.9 82.8C209.4 82 210.7 82.7 210.7 84.4L210.7 158C210.7 159.8 209.4 161.9 207.9 162.7L131 207.1C129.5 208 128.3 207.3 128.3 205.6L128.3 132C128.3 130.2 129.5 128.1 131 127.2Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1" fill="var(--ill-top, #efe9dc)"/>
+<path d="M134.7 129.5L148.8 121.3C149.2 121.1 149.5 121.3 149.5 121.7L149.5 192.7C149.5 193.1 149.2 193.7 148.8 193.9L134.7 202.1C134.3 202.3 134 202.1 134 201.7L134 130.7C134 130.2 134.3 129.7 134.7 129.5Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1" fill="var(--ill-fill, #ffffff)"/>
+<path d="M134 136.2L149.5 127.2" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M136 146.8L136 172.8" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M147.5 140.2L147.5 166.2" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M136 184.6L147.5 178L147.5 191.8L136 198.4Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8" fill="var(--ill-top, #efe9dc)"/>
+<path d="M153.2 118.8L167.4 110.6C167.8 110.4 168.1 110.6 168.1 111L168.1 182C168.1 182.4 167.8 183 167.4 183.2L153.2 191.4C152.8 191.6 152.5 191.4 152.5 191L152.5 120C152.5 119.5 152.8 119 153.2 118.8Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1" fill="var(--ill-fill, #ffffff)"/>
+<path d="M152.5 125.5L168.1 116.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M154.6 136.1L154.6 162.1" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M166 129.5L166 155.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M154.6 173.9L166 167.3L166 181L154.6 187.7Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8" fill="var(--ill-top, #efe9dc)"/>
+<path d="M171.5 108.2L185.6 100C186 99.8 186.3 100 186.3 100.4L186.3 171.4C186.3 171.9 186 172.4 185.6 172.6L171.5 180.8C171.1 181 170.8 180.9 170.8 180.4L170.8 109.4C170.8 109 171.1 108.4 171.5 108.2Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1" fill="var(--ill-fill, #ffffff)"/>
+<path d="M170.8 114.9L186.3 105.9" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M172.8 125.5L172.8 151.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M184.3 118.9L184.3 144.9" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M172.8 163.3L184.3 156.7L184.3 170.5L172.8 177.1Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8" fill="var(--ill-top, #efe9dc)"/>
+<path d="M189.7 97.7L203.9 89.5C204.3 89.3 204.6 89.5 204.6 89.9L204.6 160.9C204.6 161.3 204.3 161.9 203.9 162.1L189.7 170.3C189.4 170.5 189.1 170.3 189.1 169.9L189.1 98.9C189.1 98.4 189.4 97.9 189.7 97.7Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1" fill="var(--ill-fill, #ffffff)"/>
+<path d="M189.1 104.4L204.6 95.4" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M191.1 115L191.1 141" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M202.6 108.4L202.6 134.4" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8"/>
+<path d="M191.1 152.8L202.6 146.2L202.6 159.9L191.1 166.6Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8" fill="var(--ill-top, #efe9dc)"/>
+</svg>
+<text x="226" y="196" font-size="12" text-anchor="middle" fill="var(--ill-line, #4a5568)">EVS1004D</text>
+</svg>

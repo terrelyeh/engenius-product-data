@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none" stroke="#4a5568" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<!-- 由 tools/build_iso_exports.py 從 line-art-iso/large/ecs208l.svg 產生（light），不要手改 -->
+<path d="M87.9 170.5L228 89.7L152.1 45.8L12 126.7Z" fill="#efe9dc" stroke="none"/>
+<path d="M87.9 194.2L87.9 170.5L12 126.7L12 150.3Z" fill="#efe9dc" stroke="none"/>
+<path d="M87.9 194.2L228 113.3L228 89.7L87.9 170.5Z" fill="#ffffff" stroke="none"/>
+<path d="M12 126.7L87.9 170.5L228 89.7M87.9 170.5L87.9 194.2" stroke-width="1.1"/>
+<path d="M87.9 194.2L228 113.3L228 89.7L152.1 45.8L12 126.7L12 150.3Z"/>
+<path d="M91.1 173.8L103.2 166.8" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M106.7 164.8L115.5 159.7" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M98.4 180.6L101.1 179" stroke="#0277BD" stroke-width="1.4"/>
+<circle cx="108.6" cy="174.7" r="0.5" fill="#8a94a3" stroke="none"/>
+<path d="M117.9 160.3L211.7 106.1L211.7 118.4L117.9 172.5Z" fill="#efe9dc" stroke="none"/>
+<path d="M119.3 163.2L121.8 161.8L121.8 159.6L126.1 157.1L126.1 159.3L128.7 157.8L128.7 164.7L119.3 170.1Z" stroke="#8a94a3" stroke-width="0.8" fill="#ffffff"/>
+<path d="M130.9 156.5L133.5 155L133.5 152.9L137.8 150.4L137.8 152.5L140.3 151.1L140.3 158L130.9 163.4Z" stroke="#8a94a3" stroke-width="0.8" fill="#ffffff"/>
+<path d="M142.6 149.8L145.1 148.3L145.1 146.1L149.5 143.6L149.5 145.8L152 144.3L152 151.2L142.6 156.6Z" stroke="#8a94a3" stroke-width="0.8" fill="#ffffff"/>
+<path d="M154.3 143L156.8 141.6L156.8 139.4L161.1 136.9L161.1 139.1L163.7 137.6L163.7 144.5L154.3 149.9Z" stroke="#8a94a3" stroke-width="0.8" fill="#ffffff"/>
+<path d="M165.9 136.3L168.5 134.8L168.5 132.7L172.8 130.2L172.8 132.3L175.3 130.9L175.3 137.8L165.9 143.2Z" stroke="#8a94a3" stroke-width="0.8" fill="#ffffff"/>
+<path d="M177.6 129.5L180.1 128.1L180.1 125.9L184.5 123.4L184.5 125.6L187 124.1L187 131L177.6 136.4Z" stroke="#8a94a3" stroke-width="0.8" fill="#ffffff"/>
+<path d="M189.3 122.8L191.8 121.4L191.8 119.2L196.1 116.7L196.1 118.9L198.6 117.4L198.6 124.3L189.3 129.7Z" stroke="#8a94a3" stroke-width="0.8" fill="#ffffff"/>
+<path d="M200.9 116.1L203.5 114.6L203.5 112.4L207.8 110L207.8 112.1L210.3 110.7L210.3 117.6L200.9 123Z" stroke="#8a94a3" stroke-width="0.8" fill="#ffffff"/>
+</svg>

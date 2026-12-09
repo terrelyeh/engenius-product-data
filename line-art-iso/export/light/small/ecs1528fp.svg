@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" fill="none" stroke="#4a5568" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<!-- 由 tools/build_iso_exports.py 從 line-art-iso/small/ecs1528fp.svg 產生（light），不要手改 -->
+<path d="M37.9 68.7L88.9 39.2L55.8 20.1L4.8 49.5Z" fill="#efe9dc" stroke="none"/>
+<path d="M37.9 74.6L37.9 68.7L4.8 49.5L4.8 55.4Z" fill="#efe9dc" stroke="none"/>
+<path d="M37.9 74.6L88.9 45.1L88.9 39.2L37.9 68.7Z" fill="#ffffff" stroke="none"/>
+<path d="M4.8 49.5L37.9 68.7L88.9 39.2M37.9 68.7L37.9 74.6" stroke-width="1.1"/>
+<path d="M37.9 74.6L88.9 45.1L88.9 39.2L55.8 20.1L4.8 49.5L4.8 55.4Z"/>
+<path d="M36.1 69.8L37.5 68.9C37.7 68.8 37.9 68.9 37.9 69.2L37.9 74.1C37.9 74.3 37.7 74.7 37.5 74.8L36.1 75.6C35.8 75.8 35.6 75.7 35.6 75.4L35.6 70.5C35.6 70.2 35.8 69.9 36.1 69.8Z" fill="#efe9dc"/>
+<path d="M89.3 39L90.8 38.2C91 38 91.2 38.1 91.2 38.4L91.2 43.3C91.2 43.6 91 43.9 90.8 44L89.3 44.9C89.1 45 88.9 44.9 88.9 44.7L88.9 39.7C88.9 39.5 89.1 39.1 89.3 39Z" fill="#efe9dc"/>
+<path d="M38.9 69.6L41.4 68.1" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M38.9 70.9L40.7 69.9L40.7 71.9L38.9 72.9Z" fill="#8a94a3" stroke="none"/>
+<circle cx="42.3" cy="69.1" r="0.5" fill="#0277BD" stroke="none"/>
+<circle cx="44" cy="69.8" r="0.5" fill="#8a94a3" stroke="none"/>
+<path d="M58.2 58.3L60.7 56.9L60.7 60.3L58.2 61.7Z" fill="#8a94a3" stroke="none"/>
+<path d="M61.7 56.3L64.1 54.9L64.1 58.3L61.7 59.7Z" fill="#8a94a3" stroke="none"/>
+<path d="M65.2 54.3L67.6 52.9L67.6 56.3L65.2 57.7Z" fill="#8a94a3" stroke="none"/>
+<path d="M69.7 51.7L72.1 50.3L72.1 53.7L69.7 55.1Z" fill="#8a94a3" stroke="none"/>
+<path d="M73.2 49.7L75.6 48.3L75.6 51.7L73.2 53.1Z" fill="#8a94a3" stroke="none"/>
+<path d="M76.6 47.7L79.1 46.3L79.1 49.7L76.6 51.1Z" fill="#8a94a3" stroke="none"/>
+<path d="M80.6 46.9L83.4 45.3L83.4 47.1L80.6 48.8Z" fill="#8a94a3" stroke="none"/>
+<path d="M84.5 44.7L87.3 43.1L87.3 44.9L84.5 46.5Z" fill="#8a94a3" stroke="none"/>
+</svg>

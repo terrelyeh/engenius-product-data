@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none" stroke="var(--ill-line, #4a5568)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M85.9 173L228 91L154.1 48.3L12 130.3Z" fill="var(--ill-top, #efe9dc)" stroke="none"/>
+<path d="M85.9 191.7L85.9 173L12 130.3L12 149Z" fill="var(--ill-top, #efe9dc)" stroke="none"/>
+<path d="M85.9 191.7L228 109.7L228 91L85.9 173Z" fill="var(--ill-fill, #ffffff)" stroke="none"/>
+<path d="M12 130.3L85.9 173L228 91M85.9 173L85.9 191.7" stroke-width="1.1"/>
+<path d="M85.9 191.7L228 109.7L228 91L154.1 48.3L12 130.3L12 149Z"/>
+<path d="M87.3 175.7L96.6 170.3" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<circle cx="91.6" cy="176.3" r="0.8" fill="var(--ill-led, #0277BD)" stroke="none"/>
+<circle cx="91.6" cy="179.6" r="0.8" fill="var(--ill-detail, #8a94a3)" stroke="none"/>
+<circle cx="91.6" cy="183" r="0.8" fill="var(--ill-detail, #8a94a3)" stroke="none"/>
+<circle cx="96" cy="177.1" r="0.8" fill="var(--ill-detail, #8a94a3)" stroke="none"/>
+<circle cx="96" cy="180.5" r="0.8" fill="var(--ill-detail, #8a94a3)" stroke="none"/>
+<path d="M102.3 174.6L102.3 174.6C102.9 174.3 103.3 174.5 103.3 175.2L103.3 175.2C103.3 175.9 102.9 176.6 102.3 177L102.3 177C101.8 177.3 101.3 177 101.3 176.4L101.3 176.4C101.3 175.7 101.8 174.9 102.3 174.6Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1" fill="var(--ill-fill, #ffffff)"/>
+<circle cx="108.2" cy="172.9" r="0.5" fill="var(--ill-detail, #8a94a3)" stroke="none"/>
+<path d="M112.3 162.9L150.2 141L150.2 151.5L112.3 173.3Z" fill="var(--ill-top, #efe9dc)" stroke="none"/>
+<path d="M152.7 139.6L190.6 117.7L190.6 128.2L152.7 150Z" fill="var(--ill-top, #efe9dc)" stroke="none"/>
+<path d="M113.7 165.4L115.6 164.3L115.6 162.6L118.9 160.7L118.9 162.4L120.9 161.3L120.9 166.8L113.7 170.9Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8" fill="var(--ill-fill, #ffffff)"/>
+<path d="M123.1 160L125.1 158.9L125.1 157.1L128.4 155.2L128.4 157L130.3 155.9L130.3 161.4L123.1 165.5Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8" fill="var(--ill-fill, #ffffff)"/>
+<path d="M132.3 154.7L134.2 153.6L134.2 151.9L137.5 150L137.5 151.7L139.4 150.6L139.4 156.1L132.3 160.2Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8" fill="var(--ill-fill, #ffffff)"/>
+<path d="M141.7 149.3L143.6 148.2L143.6 146.5L146.9 144.5L146.9 146.3L148.8 145.2L148.8 150.7L141.7 154.8Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8" fill="var(--ill-fill, #ffffff)"/>
+<path d="M154 142.1L156 141L156 139.3L159.3 137.4L159.3 139.1L161.2 138L161.2 143.5L154 147.6Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8" fill="var(--ill-fill, #ffffff)"/>
+<path d="M163.5 136.7L165.4 135.6L165.4 133.8L168.7 131.9L168.7 133.7L170.6 132.6L170.6 138L163.5 142.2Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8" fill="var(--ill-fill, #ffffff)"/>
+<path d="M172.6 131.4L174.6 130.3L174.6 128.6L177.9 126.7L177.9 128.4L179.8 127.3L179.8 132.8L172.6 136.9Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8" fill="var(--ill-fill, #ffffff)"/>
+<path d="M182 126L183.9 124.9L183.9 123.1L187.2 121.2L187.2 123L189.2 121.9L189.2 127.4L182 131.5Z" stroke="var(--ill-detail, #8a94a3)" stroke-width="0.8" fill="var(--ill-fill, #ffffff)"/>
+</svg>

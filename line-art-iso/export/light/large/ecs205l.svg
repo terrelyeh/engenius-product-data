@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" fill="none" stroke="#4a5568" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<!-- 由 tools/build_iso_exports.py 從 line-art-iso/large/ecs205l.svg 產生（light），不要手改 -->
+<path d="M90.9 169.9L228 90.7L149.1 45.2L12 124.4Z" fill="#efe9dc" stroke="none"/>
+<path d="M90.9 194.8L90.9 169.9L12 124.4L12 149.3Z" fill="#efe9dc" stroke="none"/>
+<path d="M90.9 194.8L228 115.6L228 90.7L90.9 169.9Z" fill="#ffffff" stroke="none"/>
+<path d="M12 124.4L90.9 169.9L228 90.7M90.9 169.9L90.9 194.8" stroke-width="1.1"/>
+<path d="M90.9 194.8L228 115.6L228 90.7L149.1 45.2L12 124.4L12 149.3Z"/>
+<path d="M94.2 173.4L107 166" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M110.6 163.9L119.8 158.5" stroke="#8a94a3" stroke-width="1.1"/>
+<path d="M99.1 182.1L101.9 180.5" stroke="#0277BD" stroke-width="1.4"/>
+<circle cx="112.6" cy="174.3" r="0.5" fill="#8a94a3" stroke="none"/>
+<path d="M141.1 148.4L202.9 112.7L202.9 125.4L141.1 161.1Z" fill="#efe9dc" stroke="none"/>
+<path d="M142.5 151.5L145.1 149.9L145.1 147.6L149.7 145L149.7 147.3L152.3 145.8L152.3 153L142.5 158.7Z" stroke="#8a94a3" stroke-width="0.8" fill="#ffffff"/>
+<path d="M154.9 144.3L157.5 142.8L157.5 140.5L162 137.9L162 140.2L164.7 138.6L164.7 145.9L154.9 151.6Z" stroke="#8a94a3" stroke-width="0.8" fill="#ffffff"/>
+<path d="M167.2 137.2L169.9 135.6L169.9 133.4L174.4 130.7L174.4 133L177.1 131.5L177.1 138.7L167.2 144.4Z" stroke="#8a94a3" stroke-width="0.8" fill="#ffffff"/>
+<path d="M179.5 130.1L182.2 128.6L182.2 126.3L186.7 123.7L186.7 125.9L189.4 124.4L189.4 131.6L179.5 137.3Z" stroke="#8a94a3" stroke-width="0.8" fill="#ffffff"/>
+<path d="M191.7 123.1L194.3 121.5L194.3 119.2L198.9 116.6L198.9 118.9L201.5 117.4L201.5 124.6L191.7 130.3Z" stroke="#8a94a3" stroke-width="0.8" fill="#ffffff"/>
+</svg>
