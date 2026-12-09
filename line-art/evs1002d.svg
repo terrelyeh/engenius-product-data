@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" fill="none" stroke="var(--ill-line, #4a5568)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M76 17 72 13H20V79L24 82" fill="var(--ill-top, #efe9dc)"/><path d="M25 18 20.5 13.5" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="24" y="17" width="52" height="66" rx="2" fill="var(--ill-fill, #ffffff)"/>
+<path d="M62.5 23.4h9" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="30.8" y="32.3" width="2.6" height="1.1" rx="0.5" fill="var(--ill-led, #0277BD)" stroke="none"/><rect x="30.8" y="36.6" width="2.6" height="1.1" rx="0.5" fill="var(--ill-led, #0277BD)" stroke="none"/>
+<rect x="30.8" y="45.4" width="2.6" height="1.1" rx="0.5" fill="var(--ill-detail, #8a94a3)" stroke="none"/><rect x="30.8" y="49.8" width="2.6" height="1.1" rx="0.5" fill="var(--ill-detail, #8a94a3)" stroke="none"/>
+<circle cx="32.1" cy="57.1" r="2.6" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<circle cx="32.1" cy="64.1" r="2.6" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="30.5" y="69.8" width="3.2" height="6.6" rx="0.6" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="39.6" y="28.7" width="32" height="50" rx="1.5" fill="var(--ill-top, #efe9dc)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="41.9" y="31" width="12.5" height="45.4" rx="0.8" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="41.9" y="66.4" width="12.5" height="10" rx="0.8" fill="var(--ill-top, #efe9dc)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="56.8" y="31" width="12.5" height="45.4" rx="0.8" fill="var(--ill-fill, #ffffff)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<rect x="56.8" y="66.4" width="12.5" height="10" rx="0.8" fill="var(--ill-top, #efe9dc)" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+<path d="M41.9 36h12.5M44.3 46v13.6M52 46v13.6M56.8 36h12.5M59.2 46v13.6M66.9 46v13.6" stroke="var(--ill-detail, #8a94a3)" stroke-width="1.1"/>
+</svg>
