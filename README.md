@@ -34,10 +34,13 @@ logo/
   engenius-cloud/     EnGenius Cloud Logo：只有 PNG
 icons/
   icons.js            共用圖示原始碼（客製樣板用，v1.2）
+                      只有最早的 15 個小圖示、7 張示意圖，其他只有 SVG 檔
   small/              24×24 小圖示 SVG，顏色跟著文字色（currentColor）
                       camera-dome／bullet／fisheye／generic：攝影機類型小圖（小尺寸按類型，不按型號）
+                      網路、伺服器、使用者端設備、場所、狀態等常用圖示也在這裡；
+  overview.svg        小圖示總覽，依用途分組、附檔名（tools/build_icon_overview.py 產生）
   illustrations/      96×96 設備示意圖 SVG（不是產品照，用的時候標「示意圖」）
-                      computer（電腦、管理端）、server（伺服器）是通用設備，只有 SVG 檔，icons.js 裡沒有
+                      desktop（桌機、管理端）、server（伺服器）是通用設備；跟 small/ 同名的是同一種設備
 tools/check.py        檢查規格檔與圖檔
 ```
 
@@ -67,6 +70,8 @@ tools/check.py        檢查規格檔與圖檔
 - **推上去會自動檢查**：`python3 tools/check.py`，必填欄位、數字範圍、圖檔存在、檔名小寫。
 - **每次加型號或改規格**：在 `CHANGELOG.md` 加一行。
 - **新型號的圖**：先用 product-icon skill 從產品照片做產品 icon，再用 line-art skill 畫線稿。
+
+- **加小圖示**：24×24、線寬 1.6、圓角線頭、正面視角、只用 `currentColor`；自己畫，不從別的圖示庫複製。加完把名稱寫進 `tools/build_icon_overview.py` 的分組並跑一次，`tools/check.py` 會檢查有沒有漏。
 
 ## 使用範圍
 
