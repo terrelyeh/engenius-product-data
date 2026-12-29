@@ -41,6 +41,9 @@ need(r.returncode == 0, (r.stdout.strip() or r.stderr.strip()).removeprefix("✗
 r = subprocess.run([sys.executable, str(ROOT / "tools/build_iso_exports.py"), "--check"], capture_output=True, text=True)
 need(r.returncode == 0, (r.stdout.strip() or r.stderr.strip()).removeprefix("✗ "))
 
+r = subprocess.run([sys.executable, str(ROOT / "tools/build_icon_overview.py"), "--check"], capture_output=True, text=True)
+need(r.returncode == 0, (r.stdout.strip() or r.stderr.strip()).removeprefix("✗ "))
+
 if errors:
     print("\n".join("✗ " + e for e in errors)); sys.exit(1)
 print(f"✓ {len(seen)} 台攝影機，圖檔都在")
