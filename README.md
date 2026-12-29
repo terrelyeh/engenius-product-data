@@ -37,7 +37,7 @@ icons/
                       只有最早的 15 個小圖示、7 張示意圖，其他只有 SVG 檔
   small/              24×24 小圖示 SVG，顏色跟著文字色（currentColor）
                       camera-dome／bullet／fisheye／generic：攝影機類型小圖（小尺寸按類型，不按型號）
-                      網路、伺服器、使用者端設備、場所、狀態等常用圖示也在這裡；
+                      網路、伺服器、使用者端設備、場所、狀態等常用圖示也在這裡
   overview.svg        小圖示總覽，依用途分組、附檔名（tools/build_icon_overview.py 產生）
   illustrations/      96×96 設備示意圖 SVG（不是產品照，用的時候標「示意圖」）
                       desktop（桌機、管理端）、server（伺服器）是通用設備；跟 small/ 同名的是同一種設備
