@@ -1,5 +1,6 @@
 # 更新紀錄
 
+- 2026-12-29：共用示意圖加 2 張通用設備：`icons/illustrations/computer.svg`（電腦、管理端）、`server.svg`（伺服器，三台疊放的機架主機，跟直立的 `nvs.svg` 分開）；只有 SVG 檔，`icons.js` 沒改。
 - 2026-12-09：加 product-icon skill（`.claude/skills/product-icon/`）：用產品照片產生產品 icon，正面與斜角各一張，指令寫法依產品線分開；補 EVS1002D、EVS1004D 的產品 icon（原本沒有，用這個 skill 從照片產生）。
 - 2026-12-09：加 PoE 延伸器 EXT 線稿 3 款（EXT1105P、1106、1109P），正面與等角斜視都有，加 `extender` 總覽圖。ENH500-AX、ENStation6、ECP106-int／212-int 已 EOL、EPC 是軟體，不畫。
 - 2026-12-09：加戶外橋接 EOC 線稿 5 款（EOC600、610、655、655-C18、655-C23），正面與等角斜視都有，加 `bridge` 總覽圖；`iso.py` 加直立柱、帶接頭的機身與格柵線三個畫法。

@@ -37,6 +37,7 @@ icons/
   small/              24×24 小圖示 SVG，顏色跟著文字色（currentColor）
                       camera-dome／bullet／fisheye／generic：攝影機類型小圖（小尺寸按類型，不按型號）
   illustrations/      96×96 設備示意圖 SVG（不是產品照，用的時候標「示意圖」）
+                      computer（電腦、管理端）、server（伺服器）是通用設備，只有 SVG 檔，icons.js 裡沒有
 tools/check.py        檢查規格檔與圖檔
 ```
 
